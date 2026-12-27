@@ -1,0 +1,747 @@
+/* ---------------------------------------------------------LandingPage Ajánlatkérés Rész------------------------------------------------- */
+.landingPage-offerRequest {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 100%;
+
+    background:
+        radial-gradient(circle 600px at 0% 0%,
+            rgba(0, 110, 190, 0.18),
+            transparent),
+        radial-gradient(circle 500px at 100% 100%,
+            rgba(0, 180, 230, 0.10),
+            transparent),
+        var(--bg);
+
+    /* padding: 50px 10px; */
+    padding: var(--section-padding) clamp(20px, 4vw, 60px);
+    color: var(--text-light);
+}
+
+
+/* ----------------------- Ajánlatkérés kontaktok -------------------------- */
+.landingPage-offerRequest-contacts {
+    display: flex;
+    flex-direction: column;
+
+    gap: 1.2rem;
+    max-width: 650px;
+    height: 460px;
+
+    padding: 5px;
+
+    color: var(--text-light);
+}
+
+.landingPage-offerRequest-contactsTitle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.landingPage-offerRequest-contactsTitle h2 {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 1.6rem;
+    font-weight: 650;
+    letter-spacing: 1px;
+    color: var(--primary);
+}
+
+.landingPage-offerRequest-contactsTitle h3 {
+    color: var(--text-light);
+    text-align: left;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.landingPage-offerRequest-contactsTitle p {
+    color: var(--text-light);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+
+.landingPage-offerRequest-contacts-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.landingPage-offerRequest-contacts-allItem {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+}
+
+.landingPage-offerRequest-contacts-allItem i {
+    color: var(--primary);
+    font-size: 1.4rem;
+}
+
+.landingPage-offerRequest-contacts-allItemText {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.landingPage-offerRequest-contacts-allItemText a {
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-size: 1.08rem;
+    color: var(--text-light);
+}
+
+
+
+/* ----------------------- Ajánlatkérés űrlap -------------------------- */
+.landingPage-offerRequest-offerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    flex: 1 1 0;
+    width: 100%;
+    max-width: 820px;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 2rem;
+
+    background: linear-gradient(145deg,
+            rgba(255, 255, 255, 0.06),
+            rgba(255, 255, 255, 0.015));
+    border: 1px solid color-mix(in srgb, var(--primary) 50%, transparent);
+    border-radius: var(--radius-xl);
+    box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.35),
+        0 0 40px color-mix(in srgb, var(--primary) 10%, transparent),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.landingPage-offerRequest-header {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 1rem;
+    font-weight: 500;
+
+    color: var(--text-light);
+}
+
+.landingPage-offerRequest-header h2 {
+    text-align: center;
+    color: var(--text-light);
+    font-size: 2.6rem;
+    font-weight: 700;
+
+    > b {
+        color: var(--primary);
+        font-weight: 750;
+    }
+}
+
+.landingPage-offerRequest-header p {
+    text-align: center;
+}
+
+
+/* -------- Közös labelek FORM -------- */
+.landingPage-offerRequest-formItem label,
+.landingPage-offerRequest-formItem-select label,
+.landingPage-offerRequest-formItem-selectCheckbox label,
+.landingPage-offerRequest-fullWidthItem label {
+    width: 100%;
+    text-align: left;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: var(--text-light);
+}
+
+
+.landingPage-offerRequest-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    max-width: 1400px;
+}
+
+.landingPage-offerRequest-formDatas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.1rem;
+}
+
+
+.landingPage-offerRequest-formItem {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    color: var(--text-light);
+}
+
+/* -------- Input-os form item ------- */
+.landingPage-offerRequest-formItem input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5rem 0.8rem;
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 500;
+    background: var(--bg-surface);
+    color: var(--text-light);
+
+    border-radius: var(--radius-s);
+    border: 1.5px solid var(--bg-surface);
+    outline: none;
+
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s ease;
+    background: 0.2s ease;
+}
+
+
+.landingPage-offerRequest-formItem input:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.landingPage-offerRequest-formItem input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 1px 6px var(--primary);
+}
+
+
+/* -------- Select-es form item ------- */
+.landingPage-offerRequest-formItem-select {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    min-width: 0;
+
+    color: var(--text-light);
+}
+
+.landingPage-offerRequest-formItem-select select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    width: 100%;
+    padding: 0.6rem;
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-light);
+
+    background: var(--bg-surface);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23a9b4c2' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+
+    border: 1.5px solid var(--bg-surface);
+    border-radius: var(--radius-m);
+    cursor: pointer;
+    outline: none;
+
+    transition:
+        border-color 0.2s ease;
+}
+
+.landingPage-offerRequest-formItem-select select:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.landingPage-offerRequest-formItem-select select:focus {
+    border-color: var(--primary);
+}
+
+.landingPage-offerRequest-formItem-select select option {
+    background: var(--bg-surface);
+    color: var(--text-light);
+}
+
+/* -------- Checkbox csoportok (a value szövegéből "chip" lesz) ------- */
+.landingPage-offerRequest-formItem-selectCheckbox {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-light);
+}
+
+.landingPage-offerRequest-formItem-selectCheckbox label {
+    flex: 0 0 100%;
+    margin-bottom: 2px;
+}
+
+.landingPage-offerRequest-formItem-selectCheckbox input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 10px 18px;
+
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 550;
+    line-height: 1.2;
+    color: var(--text-light);
+
+    background: var(--bg-surface);
+    border: 1.5px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    outline: none;
+    user-select: none;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.15s ease;
+}
+
+.landingPage-offerRequest-formItem-selectCheckbox input[type="checkbox"]::after {
+    content: attr(value);
+}
+
+.landingPage-offerRequest-formItem-selectCheckbox input[type="checkbox"]:hover {
+    border-color: color-mix(in srgb, var(--primary) 70%, transparent);
+}
+
+.landingPage-offerRequest-formItem-selectCheckbox input[type="checkbox"]:active {
+    transform: scale(0.97);
+}
+
+.landingPage-offerRequest-formItem-selectCheckbox input[type="checkbox"]:focus-visible {
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--primary) 30%, transparent);
+    border-color: var(--primary);
+}
+
+.landingPage-offerRequest-formItem-selectCheckbox input[type="checkbox"]:checked {
+    background: color-mix(in srgb, var(--primary) 20%, var(--bg-surface));
+    border-color: var(--primary);
+    box-shadow: 0 0 14px color-mix(in srgb, var(--primary) 25%, transparent);
+}
+
+.landingPage-offerRequest-formItem-selectCheckbox input[type="checkbox"]:checked::before {
+    content: "✓";
+    font-weight: 700;
+    color: var(--primary);
+}
+
+
+
+
+.landingPage-offerRequest-fullWidthItem {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    color: var(--text-light);
+}
+
+.landingPage-offerRequest-fullWidthItem textarea {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 140px;
+    padding: 0.4em 0.6em;
+
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.5;
+    background: var(--bg-surface);
+    color: var(--text-light);
+
+
+    border-radius: var(--radius-s);
+    border: 1.5px solid var(--bg-surface);
+    outline: none;
+    resize: none;
+
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s ease;
+}
+
+.landingPage-offerRequest-fullWidthItem textarea:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.landingPage-offerRequest-fullWidthItem textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 1px 6px var(--primary);
+}
+
+
+/* --- Adatkezelési tájékoztató szöveg --- */
+.offerRequest-privacyPolicy {
+    margin-right: auto;
+    margin-left: auto;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    text-align: center;
+    max-width: 85%;
+}
+.offerRequest-privacyPolicy a {
+    text-decoration: none;
+    color: var(--primary);
+}
+
+/* -------- Gomb ------- */
+.landingPage-offerRequest-formButton {
+    display: flex;
+    justify-content: center;
+    padding-top: 4px;
+}
+
+.landingPage-offerRequest-formButton button {
+    width: 100%;
+    max-width: 320px;
+    height: 52px;
+
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: 650;
+    letter-spacing: 0.8px;
+    color: var(--text-dark);
+
+    background: var(--blue-button-gradient);
+    border: none;
+    border-radius: var(--radius-l);
+    outline: none;
+    cursor: pointer;
+
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--primary) 35%, transparent);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        filter 0.25s ease;
+}
+
+.landingPage-offerRequest-formButton button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.02);
+    box-shadow: 0 5px 12px color-mix(in srgb, var(--primary) 45%, transparent);
+}
+
+.landingPage-offerRequest-formButton button:active {
+    transform: translateY(-1px);
+}
+
+.landingPage-offerRequest-formButton button:focus-visible {
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--primary) 35%, transparent);
+}
+
+/* -------- Placeholder + autofill ------- */
+.landingPage-offerRequest-form input::placeholder,
+.landingPage-offerRequest-form textarea::placeholder {
+    color: var(--text-light);
+    opacity: 0.4;
+    font-size: 0.95rem;
+}
+
+/* ---------------------------------------------------------Animációk------------------------------------------------- */
+.hiddenOfferRequest {
+    opacity: 0;
+    transition: transform 0.65s ease, opacity 0.65s ease;
+}
+
+.hiddenOfferRequest:nth-child(1) {
+    transform: translateX(-25%);
+}
+
+.hiddenOfferRequest:nth-child(2) {
+    transform: translateX(25%);
+}
+
+.showOfferRequest {
+    opacity: 1;
+}
+
+.showOfferRequest:nth-child(1) {
+    transform: translateX(0);
+}
+
+.showOfferRequest:nth-child(2) {
+    transform: translateX(0);
+}
+
+
+
+
+/* --------------------------------------------------------- Mobilos verzió ------------------------------------------------- */
+@media (max-width: 768px) {
+
+    /* ANIMÁCIÓK */
+    .hiddenOfferRequest {
+        opacity: 0;
+        transition: transform 0.65s ease, opacity 0.65s ease;
+    }
+
+    .hiddenOfferRequest:nth-child(1) {
+        transform: translateY(-25%);
+    }
+
+    .hiddenOfferRequest:nth-child(2) {
+        transform: translateY(25%);
+    }
+
+    .showOfferRequest {
+        opacity: 1;
+    }
+
+    .showOfferRequest:nth-child(1) {
+        transform: translateY(0);
+    }
+
+    .showOfferRequest:nth-child(2) {
+        transform: translateY(0);
+    }
+
+
+    .landingPage-offerRequest {
+        flex-direction: column;
+        padding: var(--section-padding-mobile) 20px;
+    }
+
+    .landingPage-offerRequest-contacts {
+        max-width: 360px;
+        width: 100%;
+        height: auto;
+    }
+
+
+    .landingPage-offerRequest-contacts h3 {
+        font-size: 1.5em;
+        font-weight: 600;
+    }
+
+    .landingPage-offerRequest-contacts p {
+        font-size: 1em;
+        font-weight: 550;
+    }
+
+    .landingPage-offerRequest-contacts-container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .landingPage-offerRequest-contacts-allItem {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .landingPage-offerRequest-contacts-allItem i {
+        color: var(--primary);
+    }
+
+    .landingPage-offerRequest-contacts-allItemText {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .landingPage-offerRequest-contacts-allItemText h3 {
+        font-size: 1.1rem !important;
+        letter-spacing: 0.8px;
+    }
+
+    .landingPage-offerRequest-contacts-allItemText p {
+        letter-spacing: 0.4px;
+        color: var(--text-light);
+    }
+
+
+    /* --- AJÁNLATKÉRÉSI ŰRLAP --- */
+    .landingPage-offerRequest-offerForm {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 25px;
+        margin: auto;
+
+        max-width: 360px;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+
+    .landingPage-offerRequest-header {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        color: var(--text-light);
+    }
+
+    .landingPage-offerRequest-header h2 {
+        text-align: center;
+        color: var(--text-light);
+        font-size: 2.4rem;
+        font-weight: 700;
+    }
+
+    .landingPage-offerRequest-header p {
+        text-align: center;
+        font-size: 0.95rem;
+    }
+
+
+    .landingPage-offerRequest-form {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+
+        max-width: 360px;
+    }
+
+    .landingPage-offerRequest-formDatas {
+        grid-template-columns: 1fr;
+    }
+
+    .landingPage-offerRequest-formItem {
+        display: flex;
+        align-items: center;
+    }
+
+    .landingPage-offerRequest-formItem label {
+        width: 100%;
+        text-align: left;
+    }
+
+    .landingPage-offerRequest-formItem input {
+        width: 100%;
+    }
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .landingPage-offerRequest {
+        flex-direction: column;
+        padding: var(--section-padding-ipad);
+    }
+
+    .landingPage-offerRequest-contacts {
+        max-width: 100%;
+
+        height: auto;
+    }
+
+
+    .landingPage-offerRequest-contacts h3 {
+        font-size: 17px;
+        font-weight: 550;
+        color: var(--text-light);
+    }
+
+    .landingPage-offerRequest-contacts h2 {
+        font-size: 32px !important;
+    }
+
+    .landingPage-offerRequest-contacts-container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .landingPage-offerRequest-contacts-allItem {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .landingPage-offerRequest-contacts-allItem i {
+        color: var(--primary);
+    }
+
+    .landingPage-offerRequest-contacts-allItemText {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .landingPage-offerRequest-contacts-allItemText h3 {
+        font-size: 19px !important;
+        letter-spacing: 1px;
+    }
+
+    .landingPage-offerRequest-contacts-allItemText p {
+        letter-spacing: 1px;
+        color: var(--text-light);
+    }
+
+    /* --- AJÁNLATKÉRÉSI ŰRLAP --- */
+    .landingPage-offerRequest-offerForm {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .landingPage-offerRequest-header {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        font-size: 18px;
+        font-weight: 500;
+
+        color: var(--text-light);
+    }
+
+    .landingPage-offerRequest-header h2 {
+        text-align: center;
+        color: var(--text-light);
+        font-size: 45px;
+        font-weight: 700;
+    }
+
+    .landingPage-offerRequest-header p {
+        text-align: center;
+        font-size: 16px;
+    }
+
+
+    .landingPage-offerRequest-form {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+
+        max-width: 100%;
+    }
+
+    .landingPage-offerRequest-formDatas {
+        grid-template-columns: 1fr;
+    }
+
+    .landingPage-offerRequest-formItem {
+        display: flex;
+        align-items: center;
+    }
+
+    .landingPage-offerRequest-formItem label {
+        width: 100%;
+        text-align: left;
+    }
+
+    .landingPage-offerRequest-formItem input {
+        width: 100%;
+    }
+
+}

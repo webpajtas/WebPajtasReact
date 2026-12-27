@@ -1,0 +1,286 @@
+/* ---------------------------------------------------------LandingPage Hogyan Dolgozunk?------------------------------------------------- */
+.landingPage-howWeWork {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    /* padding: 35px 0; */
+    padding: var(--section-padding) 35px;
+}
+
+.landingPage-howWeWorkTitle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.landingPage-howWeWorkTitle h2 {
+    display: flex;
+    justify-content: center;
+    font-size: 1.4rem;
+    font-weight: 650;
+    letter-spacing: 1px;
+    color: var(--primary);
+}
+
+.landingPage-howWeWorkTitle p {
+    color: var(--text-light);
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: 550;
+    max-width: 50%;
+}
+
+
+
+.landingPage-howWeWork-IconsContainer {
+    position: relative;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5em;
+
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.landingPage-howWeWork-IconsContainer::before {
+    content: "";
+
+    position: absolute;
+
+    top: 50px;
+    left: 80px;
+    right: 80px;
+
+    height: 1px;
+
+    background: linear-gradient(90deg,
+            #0cbebe,
+            #5fc3ee,
+            #0cbebe);
+    border-top: 2px solid var(--primary);
+
+    z-index: 0;
+}
+
+
+
+.landingPage-howWeWork-Icon {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 10px 20px;
+
+    text-align: center;
+    color: var(--text-light);
+    max-width: 185px;
+
+    z-index: 2;
+}
+
+.landingPage-howWeWork-Icon h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--text-light);
+}
+
+.landingPage-howWeWork-Icon p {
+    font-size: 0.9rem;
+    color: var(--text-muted-light);
+}
+
+.landingPage-howWeWork-iconWrapper {
+    position: relative;
+}
+
+.landingPage-howWeWork-iconWrapper i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 85px;
+    height: 85px;
+
+    border-radius: var(--radius-xl);
+    background: var(--bg-secondary);
+    color: var(--primary);
+    font-size: 3.2rem;
+}
+
+.landingPage-howWeWork-iconWrapper span {
+    position: absolute;
+
+    top: -8px;
+    right: -8px;
+
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: var(--radius-pill);
+    background: var(--bg-secondary);
+    border: 1px solid var(--primary);
+
+    color: var(--primary);
+    font-weight: 550;
+    font-size: 1.1rem;
+}
+
+/* ---------------------------------------------------------Animációk------------------------------------------------- */
+
+.hiddenHowWeWork {
+    opacity: 0;
+    transform: scale(0.6) translateX(-100%);
+
+    transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.showHowWeWork {
+    opacity: 1;
+    transform: scale(1) translateX(0);
+}
+
+
+/* --------------------------------------------------------- Mobilos verzió ------------------------------------------------- */
+@media (max-width: 768px) {
+
+    .landingPage-howWeWorkTitle h2 {
+        display: flex;
+        justify-content: center;
+        font-size: 1.2rem;
+    }
+
+    .landingPage-howWeWorkTitle p {
+        font-size: 1rem;
+        max-width: 90%;
+    }
+
+.landingPage-howWeWork-IconsContainer {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.9rem;
+}
+
+.landingPage-howWeWork-IconsContainer::before {
+    top: 40px;
+    bottom: 40px;
+    left: 42px;
+
+    width: 2px;
+    height: auto;
+}
+
+.landingPage-howWeWork-Icon {
+    display: grid;
+    grid-template-columns: 85px minmax(0, 1fr);
+    align-items: center;
+    gap: 1.5rem;
+
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    padding: 10px 0;
+
+    text-align: left;
+}
+
+    .landingPage-howWeWork-Icon h3 {
+        font-size: 1.2rem;
+    }
+
+    .landingPage-howWeWork-Icon p {
+        font-size: 0.8rem;
+    }
+
+
+.landingPage-howWeWork-iconText {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+}
+
+
+/* --------------------------------------------------------- Tabletes verzió ------------------------------------------------- */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* ------ Mobilos Animációk ------ */
+    .howWeWorkAnimation {
+        animation-name: howWeWorkAnim;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+    }
+
+
+
+    .landingPage-howWeWork-IconsContainer::before {
+        content: "";
+
+        position: absolute;
+
+    top: 50px;
+    left: 80px;
+    right: 80px;
+
+    height: 2px;
+    width: 84%;
+
+        background: linear-gradient(90deg,
+                #0cbebe,
+                #5fc3ee,
+                #0cbebe);
+        border: none;
+        z-index: 0;
+    }
+
+    .landingPage-howWeWork-Icon {
+        gap: 3rem;
+
+        text-align: center;
+        color: var(--text-light);
+        max-width: 325px;
+
+        z-index: 2;
+    }
+
+    .landingPage-howWeWork-Icon h3 {
+        font-size: 1.3rem;
+        color: var(--text-light);
+    }
+
+    .landingPage-howWeWork-Icon p {
+        font-size: 0.9rem;
+        color: var(--text-muted);
+    }
+
+    .landingPage-howWeWork-iconWrapper i {
+
+        width: 80px;
+        height: 80px;
+
+        border-radius: var(--radius-xl);
+        background: var(--bg-secondary);
+        color: var(--primary);
+        font-size: 3em;
+    }
+
+}
+
+/* --------------------------------------------------------- Laptopos verzió ------------------------------------------------- */
+@media (min-width: 1024px) and (max-width: 1500px) {
+    .landingPage-howWeWork-IconsContainer {
+        gap: 1em;
+    }
+}

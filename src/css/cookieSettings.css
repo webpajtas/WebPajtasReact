@@ -1,0 +1,308 @@
+.cookieSettings {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.cookieSettings-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+    width: 60%;
+    padding: 1.5em 1.8em;
+
+    position: fixed;
+    bottom: 25px;
+
+    z-index: 990;
+
+    background: var(--bg);
+    border: 1px solid var(--primary);
+    border-radius: 25px;
+}
+
+
+/* ------- Cookie szövegek --------- */
+.cookieSettings-texts {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15em;
+
+    color: var(--text-light);
+}
+
+/* ------- Cookie inputok --------- */
+.cookieSettings-settings {
+    display: flex;
+    gap: 1.5em;
+}
+
+.cookieSettings-setting {
+    padding: 1.2rem 0.8rem;
+
+    background: var(--bg-secondary);
+    border: 1px solid var(--bg-surface);
+    border-radius: var(--radius-l);
+
+    display: flex;
+    gap: 1em;
+
+    color: var(--text-light);
+}
+
+.cookieToggle {
+    position: relative;
+    width: 52px;
+    height: 28px;
+    flex-shrink: 0;
+}
+
+.cookieToggle input {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    opacity: 0;
+    margin: 0;
+
+    cursor: pointer;
+    z-index: 2;
+}
+
+.cookieToggle-slider {
+    position: absolute;
+    inset: 0;
+
+    background: var(--bg-surface);
+    border-radius: 999px;
+
+    transition: 0.25s ease;
+}
+
+.cookieToggle-slider::before {
+    content: "";
+
+    position: absolute;
+    width: 20px;
+    height: 20px;
+
+    left: 4px;
+    top: 4px;
+
+    background: var(--text-light);
+    border-radius: 50%;
+
+    transition: 0.25s ease;
+}
+
+.cookieToggle input:checked+.cookieToggle-slider {
+    background: var(--primary);
+}
+
+.cookieToggle input:checked+.cookieToggle-slider::before {
+    transform: translateX(24px);
+}
+
+/* ------- Cookie buttonok --------- */
+.cookieSettings-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1em;
+}
+
+.cookieSettings-buttons button {
+    padding: 1em 1.6em;
+    border-radius: 999px;
+
+    background: var(--bg-secondary);
+    border: 1px solid var(--bg-surface);
+    color: var(--text-light);
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.cookieSettings-buttons button:nth-child(1),
+.cookieSettings-buttons button:nth-child(2) {
+    background: var(--bg-secondary);
+    color: var(--text-light);
+    border: 1px solid var(--bg-surface);
+    font-weight: 650;
+}
+
+.cookieSettings-buttons button:nth-child(1):hover,
+.cookieSettings-buttons button:nth-child(2):hover {
+    border: 1px solid var(--primary);
+}
+
+.cookieSettings-buttons button:nth-child(3) {
+    background: var(--primary);
+    color: var(--text-dark);
+    font-weight: 650;
+}
+
+.cookieSettings-buttons button:nth-child(3):hover {
+    transform: translateY(-1px);
+}
+
+
+
+/* ----------------------------------------------- Tabletes verzió ----------------------------------------------- */
+@media (min-width: 481px) and (max-width: 768px) {
+
+    .cookieSettings-container {
+        left: 50%;
+        bottom: 35px;
+        transform: translateX(-50%);
+
+        width: calc(100% - 40px);
+        max-width: 650px;
+        box-sizing: border-box;
+
+        padding: 1.5rem;
+        gap: 1.2rem;
+
+        border-radius: 22px;
+    }
+
+    .cookieSettings-texts h3 {
+        font-size: 1.4rem;
+    }
+
+    .cookieSettings-texts p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
+    /* Beállítások három oszlopban */
+    .cookieSettings-settings {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.7rem;
+    }
+
+    .cookieSettings-setting {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        gap: 0.7rem;
+        padding: 1rem 0.4rem;
+
+        background: var(--bg-secondary);
+        border: 1px solid var(--bg-surface);
+        border-radius: var(--radius-m);
+    }
+
+    .cookieSettings-setting p {
+        font-size: 0.9rem;
+        text-align: center;
+    }
+
+    /* Gombok három oszlopban */
+    .cookieSettings-buttons {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.6rem;
+    }
+
+    .cookieSettings-buttons button {
+        width: 100%;
+        min-width: 0;
+
+        padding: 0.8rem 0.35rem;
+        font-size: 0.85rem;
+        white-space: normal;
+    }
+
+}
+
+/* ----------------------------------------------- Mobilos verzió ----------------------------------------------- */
+@media (max-width: 480px) {
+
+    .cookieSettings-container {
+        left: 50%;
+        bottom: 35px;
+        transform: translateX(-50%);
+
+        width: calc(100% - 24px);
+        box-sizing: border-box;
+
+        max-height: calc(100dvh - 24px);
+        overflow-y: auto;
+
+        padding: 1.2rem;
+        gap: 1rem;
+
+        border-radius: 19px;
+    }
+
+    .cookieSettings-texts h3 {
+        font-size: 1.25rem;
+    }
+
+    .cookieSettings-texts p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    /* Beállítások egymás alatt */
+    .cookieSettings-settings {
+        display: flex;
+        flex-direction: column;
+        gap: 0.65rem;
+    }
+
+    .cookieSettings-setting {
+        justify-content: space-between;
+        align-items: center;
+
+        padding: 0.85rem 1rem;
+        gap: 1rem;
+
+        background: var(--bg-secondary);
+        border: 1px solid var(--bg-surface);
+        border-radius: var(--radius-m);
+    }
+
+    .cookieSettings-setting p {
+        font-size: 0.95rem;
+    }
+
+    /* Gombok */
+    .cookieSettings-buttons {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.65rem;
+    }
+
+    .cookieSettings-buttons button {
+        width: 100%;
+        min-width: 0;
+        min-height: 46px;
+
+        padding: 0.75rem 0.5rem;
+        font-size: 0.85rem;
+    }
+
+    /* Mentés külön sorban */
+    .cookieSettings-buttons button:nth-child(2) {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    .cookieSettings-buttons button:nth-child(1) {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .cookieSettings-buttons button:nth-child(3) {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+}

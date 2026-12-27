@@ -1,0 +1,193 @@
+/* --------------------------------------- FOOTER -------------------------------------------------- */
+.footer {
+    display: flex;
+    flex-direction: column;
+    padding: 25px 120px;
+
+    font-family: "Nunito sans";
+
+    background: var(--primary);
+}
+
+/* --------------------------------------- FOOTER TOP -------------------------------------------------- */
+.footer-top {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: start;
+
+    border-bottom: 1px dotted rgba(0, 0, 0, 0.782);
+    padding-bottom: 35px;
+}
+
+.footer-top a {
+    transition: 0.2s;
+}
+
+.footer-top a:hover {
+    transform: translateX(3px);
+}
+
+/* --------------------------------------- FOOTER BOTTOM -------------------------------------------------- */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    padding-top: 10px;
+}
+
+.footer-bottomDocs {
+    display: flex;
+    gap: 2em;
+    padding-bottom: 2em;
+}
+
+.footer-bottomDocs a, button {
+    font-size: 1em;
+    text-decoration: none;
+    color: var(--text-dark);
+    transition: 0.2s;
+}
+
+.footer-bottomDocs button {
+    background: none;
+    border: none;
+    padding: 0;
+
+    font: inherit;
+    color: inherit;
+
+    cursor: pointer;
+}
+
+.footer-bottomDocs a:hover, .footer-bottomDocs button:hover {
+    transform: translateX(3px);
+}
+
+
+/* --------------------------------------- FOOTER MAIN-------------------------------------------------- */
+.footer-main {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 15px;
+    padding-top: 5px;
+
+    max-width: 350px;
+
+}
+
+.footer-main p {
+    font-size: 15px;
+}
+
+.footer-main img {
+    height: auto;
+    width: 225px;
+}
+
+.footer-mainSocial {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-mainSocial a {
+    text-decoration: none;
+    color: var(--text-dark);
+
+    font-size: 32px;
+    transition: 0.25s;
+}
+
+.footer-mainSocial a:hover {
+    transform: translateY(-3px);
+}
+
+/* --------------------------------------- FOOTER GYORS LINKEK-------------------------------------------------- */
+.footer-fastLinks {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.footer-fastLinksLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer-fastLinksLinks a {
+    text-decoration: none;
+    color: var(--text-dark);
+    align-self: flex-start;
+}
+
+/* --------------------------------------- FOOTER SZOLGÁLTATÁSOK-------------------------------------------------- */
+.footer-services {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.footer-servicesLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer-servicesLinks a {
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--text-dark);
+    align-self: flex-start;
+}
+
+/* --------------------------------------- FOOTER KAPCSOLAT-------------------------------------------------- */
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.footer-contact-itemsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-contact-item {
+    display: flex;
+    gap: 10px;
+}
+
+
+/* --------------------------------------------------------- Mobilos verzió ------------------------------------------------- */
+@media (max-width: 768px) {
+    .footer {
+        padding: 30px 20px;
+    }
+
+    .footer-top {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    /* --------------------------------------- FOOTER BOTTOM -------------------------------------------------- */
+    .footer-bottom {
+        width: 100%;
+        font-size: 15px;
+        align-items: center;
+        font-weight: 600;
+        padding: 10px;
+        box-sizing: border-box;
+
+        flex-direction: column;
+        gap: 15px;
+    }
+}

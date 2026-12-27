@@ -1,0 +1,361 @@
+/* ------------------------ AJÁNLATKÜLDŐ MODAL ----------------------------- */
+.adminPage-offerRequests-modalEmail {
+    --om-email-accent: var(--primary, #0ea5e9);
+    --om-email-accent-light: color-mix(in srgb, var(--om-email-accent) 62%, #fff);
+    --om-email-tint: color-mix(in srgb, var(--om-email-accent) 15%, transparent);
+    --om-email-line: color-mix(in srgb, var(--text-light, #f1f3f5) 12%, transparent);
+    --om-email-muted: color-mix(in srgb, var(--text-light, #f1f3f5) 58%, transparent);
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1001;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    box-sizing: border-box;
+    width: min(760px, calc(100vw - 2rem));
+    max-height: calc(100vh - 3rem);
+    padding: 0 0 1.5rem;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--om-email-line) transparent;
+
+    color: var(--text-light, #f1f3f5);
+    background: var(--bg-secondary, #22262b);
+    border: 1px solid var(--om-email-line);
+    border-radius: 18px;
+
+    box-shadow:
+        0 0 0 100vmax rgba(8, 10, 13, 0.72),
+        0 30px 80px rgba(0, 0, 0, 0.55);
+}
+
+.adminPage-offerRequests-modalEmail *,
+.adminPage-offerRequests-modalEmail *::before,
+.adminPage-offerRequests-modalEmail *::after {
+    box-sizing: border-box;
+}
+
+.adminPage-offerRequests-modalEmail>* {
+    flex-shrink: 0;
+}
+
+.adminPage-offerRequests-modalEmail h3,
+.adminPage-offerRequests-modalEmail h4,
+.adminPage-offerRequests-modalEmail p {
+    margin-top: 0;
+}
+
+/* ------------------------------- HEADER ---------------------------------- */
+.adminPage-offerRequests-modalEmail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.adminPage-offerRequests-modalEmail-header button {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--om-muted);
+    background: var(--bg-surface, #2d3238);
+    border: 1px solid var(--om-line);
+    border-radius: 10px;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.adminPage-offerRequests-modalEmail-header button:hover {
+    color: var(--text-light, #f1f3f5);
+    border-color: color-mix(in srgb, var(--om-accent) 55%, transparent);
+}
+
+.adminPage-offerRequests-modalEmail .adminPage-offerRequests-modalEmail-header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+
+
+    padding: 1.35rem 1.6rem 1.2rem;
+    background:
+        radial-gradient(520px 150px at 0% 0%, color-mix(in srgb, var(--om-email-accent) 16%, transparent), transparent 70%),
+        var(--bg-secondary, #22262b);
+    border-bottom: 1px solid var(--om-email-line);
+}
+
+.adminPage-offerRequests-modalEmail .adminPage-offerRequests-modalEmail-header h3 {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+}
+
+.adminPage-offerRequests-modalEmail .adminPage-offerRequests-modalEmail-header p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--om-email-muted);
+}
+
+/* --------------------------- SECTION CONTAINER -------------------------- */
+.adminPage-offerRequests-modalEmail-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin: 0 1.6rem;
+    min-width: 0;
+}
+
+.adminPage-offerRequests-modalEmail-container>h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0;
+
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--om-email-muted);
+}
+
+.adminPage-offerRequests-modalEmail-container>h3::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--om-email-line);
+}
+
+/* ------------------------------- CUSTOMER DATA --------------------------- */
+.adminPage-offerRequests-modalEmail-datas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.8rem;
+}
+
+.adminPage-offerRequests-modalEmail-datas-card {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    min-width: 0;
+    padding: 0.85rem 0.95rem;
+
+    background: var(--bg-surface, #2d3238);
+    border: 1px solid var(--om-email-line);
+    border-radius: 12px;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.adminPage-offerRequests-modalEmail-datas-card i {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+
+    font-size: 1.1rem;
+    color: var(--om-email-accent-light);
+    background: var(--om-email-tint);
+    border-radius: 10px;
+}
+
+.adminPage-offerRequests-modalEmail-datas-card>div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.18rem;
+    min-width: 0;
+}
+
+.adminPage-offerRequests-modalEmail-datas-card p {
+    margin: 0;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--om-email-muted);
+}
+
+.adminPage-offerRequests-modalEmail-datas-card h4 {
+    margin: 0;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+/* ------------------------------- FORM FIELDS ----------------------------- */
+.adminPage-offerRequests-modalEmail-toFill,
+.adminPage-offerRequests-modalEmail-body {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+}
+
+.adminPage-offerRequests-modalEmail-toFill {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.55rem;
+}
+
+.adminPage-offerRequests-modalEmail-toFill label,
+.adminPage-offerRequests-modalEmail-body label {
+    margin: 0.35rem 0 0.1rem;
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: color-mix(in srgb, var(--text-light, #f1f3f5) 88%, transparent);
+}
+
+.adminPage-offerRequests-modalEmail-toFill input,
+.adminPage-offerRequests-modalEmail-body textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 0.8rem 0.9rem;
+
+    font: inherit;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: var(--text-light, #f1f3f5);
+    background: var(--bg, #181b1f);
+    border: 1px solid var(--om-email-line);
+    border-radius: 10px;
+    outline: none;
+
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.adminPage-offerRequests-modalEmail-toFill input::placeholder,
+.adminPage-offerRequests-modalEmail-body textarea::placeholder {
+    color: var(--om-email-muted);
+    opacity: 1;
+}
+
+.adminPage-offerRequests-modalEmail-toFill input:hover,
+.adminPage-offerRequests-modalEmail-body textarea:hover {
+    border-color: color-mix(in srgb, var(--om-email-accent) 38%, var(--om-email-line));
+}
+
+.adminPage-offerRequests-modalEmail-toFill input:focus,
+.adminPage-offerRequests-modalEmail-body textarea:focus {
+    border-color: var(--om-email-accent);
+    box-shadow: 0 0 0 3px var(--om-email-tint);
+}
+
+.adminPage-offerRequests-modalEmail-body textarea {
+    min-height: 190px;
+    resize: none;
+    white-space: pre-wrap;
+}
+
+.adminPage-offerRequests-modalEmail button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.adminPage-offerRequests-modalEmail button:focus-visible {
+    outline: 2px solid var(--om-email-accent);
+    outline-offset: 3px;
+}
+
+
+/* ------------------------------ FOOTER ------------------------------- */
+.adminPage-offerRequests-modalEmail-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin: 0 1.6rem;
+}
+
+.adminPage-offerRequests-modalEmail-footer button {
+    padding: 0.65rem 1.2rem;
+
+    font-size: 0.88rem;
+    font-weight: 700;
+    border: 1px solid var(--om-line);
+    border-radius: 10px;
+
+    color: #fff;
+    border-color: transparent;
+    background: linear-gradient(180deg,
+            color-mix(in srgb, var(--primary) 88%, #fff),
+            color-mix(in srgb, var(--primary) 82%, #000));
+    box-shadow: 0 6px 16px color-mix(in srgb, var(--primary) 28%, transparent);
+
+    transition: filter 0.2s ease;
+}
+
+.adminPage-offerRequests-modalEmail-footer button:hover {
+    filter: brightness(1.15);
+}
+
+
+/* ------------------------------ RESPONSIVE ------------------------------- */
+@media (max-width: 600px) {
+    .adminPage-offerRequests-modalEmail {
+        width: calc(100vw - 1rem);
+        max-height: calc(100dvh - 1rem);
+        gap: 1.2rem;
+        padding-bottom: 1.1rem;
+        border-radius: 14px;
+    }
+
+    .adminPage-offerRequests-modalEmail .adminPage-offerRequests-modalEmail-header {
+        padding: 1.1rem 1rem 1rem;
+    }
+
+    .adminPage-offerRequests-modalEmail .adminPage-offerRequests-modalEmail-header h3 {
+        font-size: 1.2rem;
+    }
+
+    .adminPage-offerRequests-modalEmail .adminPage-offerRequests-modalEmail-header p {
+        font-size: 0.84rem;
+    }
+
+    .adminPage-offerRequests-modalEmail-container {
+        gap: 0.7rem;
+        margin: 0 1rem;
+    }
+
+    .adminPage-offerRequests-modalEmail-datas {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.65rem;
+    }
+
+    .adminPage-offerRequests-modalEmail-datas-card {
+        padding: 0.75rem 0.8rem;
+    }
+
+    .adminPage-offerRequests-modalEmail-datas-card i {
+        width: 36px;
+        height: 36px;
+    }
+
+    .adminPage-offerRequests-modalEmail-toFill input,
+    .adminPage-offerRequests-modalEmail-body textarea {
+        padding: 0.75rem 0.8rem;
+        font-size: 16px;
+        /* iOS ne nagyítson automatikusan a mező fókuszálásakor */
+    }
+
+    .adminPage-offerRequests-modalEmail-body textarea {
+        min-height: 170px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .adminPage-offerRequests-modalEmail-datas-card,
+    .adminPage-offerRequests-modalEmail-toFill input,
+    .adminPage-offerRequests-modalEmail-body textarea {
+        transition: none;
+    }
+}

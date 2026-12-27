@@ -1,0 +1,221 @@
+.newOfferRequest {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.8rem;
+
+    background: var(--bg);
+    min-height: 100dvh;
+
+}
+
+/* --- FELSŐ RÉSZ --- */
+.newOfferRequest-topSuccess {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 100px;
+}
+
+.newOfferRequest-topSuccess i {
+    display: flex;
+    justify-content: center;
+
+    width: max-content;
+    padding: 10px;
+
+    background: radial-gradient(circle at 30% 25%, rgba(7, 189, 230, 0.467), rgba(50, 180, 240, 0.244) 70%);
+    box-shadow:
+        0 0 0 8px rgba(57, 180, 237, 0.042),
+        0 8px 25px rgba(16, 161, 229, 0.3);
+
+    border-radius: 999px;
+}
+
+.newOfferRequest-topSuccess p {
+    font-size: 1.2rem;
+    font-weight: 650;
+    letter-spacing: 1px;
+    color: var(--primary);
+}
+
+
+/* --- FELSŐ SZÖVEGES RÉSZ --- */
+.newOfferRequest-topText {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.newOfferRequest-topText h3 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--text-light);
+}
+
+.newOfferRequest-topText p {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+
+    max-width: 75%;
+    text-align: center;
+}
+
+
+/* --- CARDS RÉSZ --- */
+.newOfferRequest-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.newOfferRequest-cards h4 {
+    font-size: 2rem;
+    color: var(--text-light);
+}
+
+
+/* --- KÁRTYA ÉS CONTAINER --- */
+.newOfferRequest-cards-container {
+    display: flex;
+    gap: 1rem;
+    max-width: 80%;
+
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.newOfferRequest-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+    flex: 1 1 0;
+
+    padding: 15px 22px;
+    box-sizing: border-box;
+
+    border: 1px solid var(--bg-surface);
+    border-radius: 12px;
+}
+
+.newOfferRequest-card-top {
+    display: flex;
+    justify-content: space-between;
+
+    color: var(--text-light);
+}
+
+.newOfferRequest-card-top i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(75deg, var(--bg-secondary), var(--primary));
+    padding: 0.6rem 0.8rem;
+
+    border-radius: 8px;
+    color: var(--text-dark);
+}
+
+.newOfferRequest-card-top span {
+    font-size: 1.3rem;
+    color: var(--text-muted);
+}
+
+
+
+.newOfferRequest-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.newOfferRequest-card-content h5 {
+    color: var(--text-light);
+
+    font-size: 1.2rem;
+    line-height: 2rem;
+}
+
+.newOfferRequest-card-content p {
+    color: var(--text-muted);
+
+    font-size: 1rem;
+    line-height: 1.25rem;
+}
+
+/* --- GOMB --- */
+.newOfferRequest button a {
+    text-decoration: none;
+    color: var(--text-dark);
+}
+
+.newOfferRequest button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+
+    margin-top: 0.6rem;
+    margin-bottom: 4rem;
+    padding: 0.9rem 1.8rem;
+
+    font-family: inherit;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: var(--text-dark);
+
+    background: linear-gradient(90deg, #10A1E5, #10CEF9);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(16, 161, 229, 0.32);
+
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.newOfferRequest button:hover {
+    background: linear-gradient(90deg, #0D87BF, #10A1E5);
+    transform: translateY(-2px);
+    box-shadow: 0 14px 34px rgba(16, 161, 229, 0.42);
+}
+
+.newOfferRequest button:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 16px rgba(16, 161, 229, 0.3);
+}
+
+.newOfferRequest button:focus-visible {
+    outline: 3px solid #10CEF9;
+    outline-offset: 3px;
+}
+
+/* -------------------------- Mobilos részek ------------------------- */
+@media (max-width: 768px) {
+
+
+    .newOfferRequest-topSuccess p {
+        font-size: 1rem;
+    }
+
+    .newOfferRequest-topText h3 {
+        font-size: 1.8rem;
+        font-weight: 650;
+    }
+
+    .newOfferRequest-topText p {
+        font-size: 0.9rem;
+        max-width: 95%;
+    }
+
+    .newOfferRequest-cards-container {
+        flex-direction: column;
+        gap: 1rem;
+        width: 90%;
+    }
+}

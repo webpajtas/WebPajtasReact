@@ -1,0 +1,647 @@
+/* ---------------------------------------------------------LandingPage Csomagok------------------------------------------------- */
+.landingPage-prices {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4em;
+    /* padding: 35px 0; */
+    padding: var(--section-padding) 0;
+}
+
+.landingPage-prices-topText {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.landingPage-prices-topText h2 {
+    display: flex;
+    justify-content: center;
+    font-size: 1.4em;
+    font-weight: 650;
+    letter-spacing: 1px;
+    color: var(--primary);
+}
+
+.landingPage-prices-topText p {
+    color: var(--text-light);
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: 550;
+    max-width: 50%;
+}
+
+
+
+.landingPage-prices-cardsContainer {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: end;
+}
+
+.landingPage-prices-card {
+    display: flex;
+    flex-direction: column;
+
+    gap: 1.6rem;
+    padding: 1rem;
+    border-radius: var(--radius-l);
+
+    color: var(--text-light);
+    background: var(--bg-secondary);
+
+    border: 1px solid var(--bg-surface);
+    box-shadow: var(--shadow-m);
+    width: 350px;
+    min-height: 525px;
+}
+
+
+.landingPage-prices-cardPopular {
+    position: relative;
+
+    border: 1px solid var(--primary);
+    box-shadow: 0 2px 12px var(--primary);
+}
+
+.landingPage-prices-cardPopular::after {
+    content: "Legnépszerűbb";
+
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    padding: 4px 10px;
+    border-radius: var(--radius-l);
+
+    background: var(--primary);
+    color: var(--text-dark);
+
+    font-size: 1.05rem;
+    font-weight: 650;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+}
+
+
+.landingPage-prices-cardText {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+}
+
+.landingPage-prices-cardText h3 {
+    font-size: 2.2rem;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+}
+
+.landingPage-prices-cardText p {
+    font-size: 1rem;
+    color: var(--text-muted);
+    font-weight: 500;
+
+    max-width: 80%;
+    text-align: center;
+}
+
+.landingPage-prices-cardList {
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+    margin-left: 5px;
+    gap: 0.5rem;
+}
+
+.landingPage-prices-cardList li {
+    position: relative;
+    padding-left: 22px;
+
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.landingPage-prices-cardList li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 18px;
+    height: 18px;
+
+    background: url(../../img/correctUl.png) center / contain no-repeat;
+}
+
+
+.landingPage-prices-cardPrice {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.landingPage-prices-cardPrice h3 {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.landingPage-prices-cardPrice span {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* --- GOMBOK --- */
+.landingPage-prices-cardButtonPopular,
+.landingPage-prices-cardButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    margin: auto 0 0 0;
+
+    cursor: pointer;
+    min-height: 42px;
+    border-radius: var(--radius-m);
+
+    text-align: center;
+    font-family: inherit;
+    text-decoration: none;
+
+}
+
+.landingPage-prices-cardButtonPopular {
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    background: var(--blue-button-gradient);
+    color: var(--text-dark);
+    border: 2px solid var(--bg);
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.landingPage-prices-cardButtonPopular:hover {
+    border-color: var(--primary);
+    background: none;
+    color: var(--text-light);
+}
+
+
+
+.landingPage-prices-cardButton {
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    background: none;
+    border: 2px solid var(--primary);
+    color: var(--text-light);
+
+    transition:
+        background 0.2s ease,
+        border 0.2s ease,
+        color 0.2s ease;
+}
+
+.landingPage-prices-cardButton:hover {
+    background: var(--blue-button-gradient);
+    border-color: var(--bg);
+    color: var(--text-dark);
+}
+
+
+
+/* LEIRÁS TÁBLÁZAT */
+.landingPage-pricesCardsDescription {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    width: 100%;
+}
+
+.landingPage-pricesCardsDescription button {
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    width: min(100%, 400px);
+    min-height: 48px;
+    padding: 12px 24px;
+
+    font-size: 1.2rem;
+    font-weight: 750;
+    letter-spacing: 0.3px;
+
+    color: var(--text-light);
+    background: var(--blue-button-gradient);
+
+    border: 1px solid var(--bg-secondary);
+    border-radius: var(--radius-l);
+
+    box-shadow:
+        0 3px 12px rgba(16, 161, 229, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.25s ease,
+        filter 0.25s ease;
+}
+
+.landingPage-pricesCardsDescription button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+
+    box-shadow:
+        0 3px 12px rgba(16, 161, 229, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.landingPage-pricesCardsDescription button:active {
+    transform: translateY(-1px);
+}
+
+.landingPage-pricesCardsDescription button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+/* Amikor a táblázat már nyitva van */
+.landingPage-pricesCardsDescription button[aria-expanded="true"]::after {
+    transform: rotate(180deg);
+}
+
+/* ------ Táblázat ------- */
+.landingPage-pricesCardsDescriptionTable {
+    width: 90%;
+    max-width: 1351px;
+
+    margin: 30px 0 auto;
+    border-radius: var(--radius-l);
+    overflow: hidden;
+
+    box-shadow: var(--shadow-m);
+
+    max-height: 0;
+    opacity: 0;
+    transform: translateY(-15px);
+
+    transition:
+        max-height 0.5s ease,
+        opacity 0.35s ease,
+        transform 0.4s ease;
+}
+
+.landingPage-pricesCardsDescriptionTable.comparisonTable-open {
+    max-height: 1000px;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.comparisonTable {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: var(--bg-secondary);
+
+    font-size: 25px;
+    color: var(--text-light);
+}
+
+.comparisonTable th {
+    width: 300px;
+    padding: 18px 20px;
+    text-align: center;
+
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.comparisonTable th:first-child {
+    text-align: left;
+}
+
+.comparisonTable td {
+    padding: 16px 20px;
+    text-align: center;
+
+    color: var(--text-light);
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.comparisonTable td:first-child {
+    text-align: left;
+    font-weight: 600;
+}
+
+.comparisonTable tr {
+    border-bottom: 1px solid var(--text-light);
+}
+
+.comparisonTable tr:last-child {
+    border-bottom: none;
+}
+
+
+/* ------- Telefonos kártyás rész ------ */
+.landingPage-pricesCardsDescriptionCards {
+    display: none;
+}
+
+
+
+
+/* ---------------------------------------------------------Animációk------------------------------------------------- */
+.hiddenPrices {
+    transition: all 0.6s ease;
+}
+
+.hiddenPrices:nth-child(1) {
+    opacity: 0.3;
+    transform: translateX(-50%);
+}
+
+.hiddenPrices:nth-child(2) {
+    opacity: 0.3;
+    transform: translateX(-60%);
+}
+
+.hiddenPrices:nth-child(3) {
+    opacity: 0.3;
+    transform: translateX(-70%);
+}
+
+.hiddenPrices:nth-child(4) {
+    opacity: 0.3;
+    transform: translateX(-80%);
+}
+
+.showPrices:nth-child(1) {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.showPrices:nth-child(2) {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.showPrices:nth-child(3) {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.showPrices:nth-child(4) {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+/* --------------------------------------------------------- Mobilos verzió ------------------------------------------------- */
+@media (max-width: 768px) {
+    .landingPage-prices {
+        padding: var(--section-padding-mobile) 20px;
+        gap: 2em;
+    }
+
+    .landingPage-prices-topText h2 {
+        display: flex;
+        justify-content: center;
+        font-size: 1.2em;
+    }
+
+    .landingPage-prices-topText p {
+        font-size: 1em;
+        max-width: 90%;
+    }
+
+
+    .landingPage-prices-cardsContainer {
+        flex-direction: column;
+    }
+
+    .landingPage-prices-card {
+        padding: 12px;
+        width: 300px;
+        min-height: 525px;
+    }
+
+    /* --- TÁBLÁZAT ELTÜNTETÉSE --- */
+    .landingPage-pricesCardsDescriptionTable.comparisonTable-open {
+        opacity: 0;
+        max-height: 0;
+        display: none;
+    }
+
+    .landingPage-pricesCardsDescription button {
+        max-width: 95%;
+    }
+
+
+    /* KÁRTYÁS ÖSSZEHASONLITÓ */
+    .landingPage-pricesCardsDescriptionCards {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        width: 100%;
+        box-sizing: border-box;
+
+        gap: 1rem;
+        padding: 12px 8px;
+
+        border-radius: var(--radius-m);
+
+        background: var(--bg-secondary);
+        box-shadow: var(--shadow-m);
+
+        opacity: 0;
+        max-height: 0;
+        overflow: hidden;
+
+        transition:
+            opacity 0.65s ease,
+            max-height 0.65s ease;
+    }
+
+    /* Kinyitott állapot */
+    .landingPage-pricesCardsDescriptionCards.comparisonMobile-open {
+        opacity: 1;
+        max-height: 4500px;
+    }
+
+    .landingPage-pricesCardsDescriptionCards-row {
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: stretch;
+
+        width: 100%;
+        gap: 0.8rem;
+    }
+
+    .landingPage-pricesCardsDescriptionCards-row h4 {
+        margin: 0;
+
+        font-size: 1.25rem;
+        font-weight: 700;
+
+        text-align: center;
+        color: var(--text-light);
+    }
+
+    .landingPage-pricesCardsDescriptionCards-card-container {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        align-items: stretch;
+        gap: 0.75rem;
+
+        max-width: 100%;
+    }
+
+    .landingPage-pricesCardsDescriptionCards-card {
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: center;
+
+        gap: 0.5rem;
+
+        width: 100%;
+        min-width: 0;
+        min-height: 85px;
+
+        box-sizing: border-box;
+
+        padding: 9px 5px;
+
+        border-radius: var(--radius-m);
+
+        background: var(--bg-surface);
+        box-shadow: var(--shadow-m);
+
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    .landingPage-pricesCardsDescriptionCards-card span:nth-child(1) {
+        margin-bottom: auto;
+
+        color: var(--text-muted-light);
+
+        font-size: 0.75rem;
+        font-weight: 600;
+        line-height: 1.2;
+    }
+
+    .landingPage-pricesCardsDescriptionCards-card span:nth-child(2) {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        min-width: 0;
+
+        margin: auto 0 auto 0;
+
+        color: var(--text-light);
+        font-size: 0.9rem;
+        font-weight: 600;
+        line-height: 1.3;
+
+        overflow-wrap: anywhere;
+        text-align: center;
+    }
+
+}
+
+
+/* ----------------- Tabletes verzió ---------------- */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .comparisonTable {
+        width: 100%;
+
+        border-collapse: collapse;
+
+        background: var(--bg-secondary);
+
+        font-size: 1.2rem;
+        color: var(--text-light);
+    }
+
+    .comparisonTable th {
+        width: 100%;
+        padding: 1.2em;
+        text-align: center;
+
+        font-size: 1.1rem;
+        font-weight: 700;
+    }
+
+    .comparisonTable th:first-child {
+        text-align: left;
+    }
+
+    .comparisonTable td {
+        padding: 1em;
+        text-align: center;
+
+        color: var(--text-light);
+        font-size: 1rem;
+        font-weight: 550;
+    }
+
+    .comparisonTable td:first-child {
+        text-align: left;
+        font-weight: 600;
+    }
+
+    .comparisonTable tr {
+        border-bottom: 1px solid var(--text-light);
+    }
+
+    .comparisonTable tr:last-child {
+        border-bottom: none;
+    }
+}
+
+
+/* ----------------- Laptopos verzió ---------------- */
+
+@media (min-width: 1024px) and (max-width: 1500px) {
+    .landingPage-prices-cardsContainer {
+        gap: 1.1rem;
+    }
+
+    .landingPage-prices-card {
+        gap: 1.4rem;
+        padding: 1rem;
+        width: 300px;
+        min-height: 550px;
+    }
+
+
+
+}

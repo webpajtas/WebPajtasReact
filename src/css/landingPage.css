@@ -1,0 +1,43 @@
+/* ----------------Landing Page--------------- */
+.landingPage {
+    display: flex;
+    flex-direction: column;
+    gap: 65px;
+    background: var(--bg);
+    
+
+    font-family: "Nunito sans";
+}
+
+
+
+
+
+
+
+/* ---------------------------------------------------------Animációk------------------------------------------------- */
+
+/* ----------------------------------- Cimek az egész oldalon ------------------------------- */
+/* .titleAnimation {
+    animation-name: titleAnim;
+    animation-timeline: view();
+    animation-range: entry 20% cover 65%;
+} */
+
+@keyframes titleAnim {
+    0% {
+        opacity: 0;
+        transform: translateY(-100px) scale(0.3);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+
+/* --------------------------------------------------------- Mobilos verzió ------------------------------------------------- */
+@media (max-width: 768px) {
+    
+}

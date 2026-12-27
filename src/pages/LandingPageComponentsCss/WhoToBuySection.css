@@ -1,0 +1,258 @@
+/* ---------------------------------------------------------LandingPage Kinek Ajánljuk Rész------------------------------------------------- */
+.landingPage-whoToBuy {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    padding: var(--section-padding) 8%;
+
+    background:
+        radial-gradient(circle 500px at 5% 0%,
+            rgba(16, 161, 229, 0.18),
+            transparent),
+        radial-gradient(circle 450px at 95% 35%,
+            rgba(16, 206, 249, 0.10),
+            transparent),
+        var(--bg);
+}
+
+.whoToBuy-leftSide {
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+
+    padding: 1.9rem;
+
+    color: var(--text-light);
+}
+
+.whoToBuy-leftSideTexts {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+
+    max-width: 650px;
+}
+
+.whoToBuy-leftSideTexts h2 {
+    font-size: 1.7rem;
+    font-weight: 650;
+    letter-spacing: 1px;
+    color: var(--primary);
+}
+
+.whoToBuy-leftSideTexts h3 {
+    color: var(--text-light);
+    font-size: 2rem;
+    font-weight: 650;
+}
+
+.whoToBuy-leftSideTexts p {
+    font-size: 1.1rem;
+    font-weight: 550;
+
+    color: var(--text-light);
+}
+
+
+.landingPage-whyUsTitle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5em;
+}
+
+
+.whoToBuy-leftSideCards {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 0.95rem;
+}
+
+.whoToBuy-leftSideCards-card {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+
+    background: var(--bg-surface);
+
+    padding: 13px 18px;
+    border-radius: var(--radius-l);
+
+    font-size: 1rem;
+    font-weight: 600;
+
+    cursor: default;
+}
+
+.whoToBuy-leftSideCards-card i {
+    color: var(--primary);
+    font-size: 0.65rem;
+}
+
+
+
+/* ------------------- Jobb oldal kép --------------------- */
+.whoToBuy-rightSide {
+    position: relative;
+
+    width: 100%;
+    max-width: 750px;
+
+    aspect-ratio: 3 / 2;
+}
+
+.whoToBuy-rightSide-img {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    filter: drop-shadow(0 20px 25px rgba(0, 0, 0, 0.5));
+}
+
+/* ------------ Weboldal képe ----------- */
+.whoToBuy-rightSide-website {
+    position: absolute;
+
+    top: 11.8%;
+    left: 12.1%;
+    width: 76%;
+    height: 69.5%;
+
+    border-radius: 10px 10px 0 0;
+
+    overflow: hidden;
+    background: transparent;
+}
+
+.whoToBuy-rightSide-website-img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    animation: websiteScroll 12s ease-in-out infinite alternate;
+}
+
+
+/* ---------------------------------------------------------Animációk------------------------------------------------- */
+.hiddenWhoToBuy {
+    opacity: 0;
+    transform: translateX(-100%);
+
+    transition: all 0.65s ease;
+}
+
+.showWhoToBuy {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+.hiddenWhoToBuyLaptop {
+    opacity: 0.5;
+    transform: translateY(50%) rotate(-75deg);
+
+    transition: 0.85s ease;
+}
+
+.showWhoToBuyLaptop {
+    opacity: 1;
+    transform: translateX(0) rotate(0);
+}
+
+
+@keyframes websiteScroll {
+
+    0%,
+    8% {
+        transform: translateY(0);
+    }
+
+    92%,
+    100% {
+        transform: translateY(-89%);
+    }
+}
+
+
+/* --------------------------------------------------------- Mobilos verzió ------------------------------------------------- */
+@media (max-width: 768px) {
+
+    /* ANIMÁCIÓK */
+    .hiddenWhoToBuy {
+        opacity: 0;
+        transform: translateX(-50%);
+
+        transition: all 0.65s ease;
+    }
+
+    .showWhoToBuy {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+
+
+    .landingPage-whoToBuy {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+        padding: var(--section-padding-mobile) 20px;
+        gap: 3em;
+    }
+
+    .whoToBuy-leftSide {
+        padding: 0;
+    }
+
+    .whoToBuy-leftSideCards-card {
+        padding: 9px 15px;
+        font-size: 15px;
+    }
+}
+
+/* ------------- Tablet ---------------- */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .landingPage-whoToBuy {
+        padding: var(--section-padding-ipad);
+    }
+
+    .whoToBuy-leftSideCards-card {
+        padding: 11px 17px;
+        font-size: 0.95rem;
+    }
+
+}
+
+/* ------------- Laptop ---------------- */
+/* @media (min-width: 1024px) and (max-width: 1420px) {
+    .whoToBuy-rightSide-website {
+        top: 3.6%;
+        left: 12.2%;
+        width: 75.6%;
+        height: clamp(64.7%, 5vw, 72%);
+
+        overflow: hidden;
+        background: transparent;
+    }
+}
+
+@media (min-width: 1421px) and (max-width: 1500px) {
+    .whoToBuy-rightSide-website {
+        top: 3.6%;
+        left: 12.2%;
+        width: 75.6%;
+        height: 68%;
+
+        overflow: hidden;
+        background: transparent;
+    }
+} */

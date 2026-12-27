@@ -1,0 +1,289 @@
+/* ---------------------------------------------------------LandingPage Referencia Munkáink------------------------------------------------- */
+.landingPage-references {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+
+    /* padding: 35px 0; */
+    padding: var(--section-padding) 35px;
+background:
+    radial-gradient(circle 600px at 20% 50%,
+        rgba(16, 161, 229, 0.15),
+        transparent),
+    radial-gradient(circle 500px at 80% 50%,
+        rgba(16, 206, 249, 0.08),
+        transparent),
+    var(--bg);
+}
+
+.landingPage-references-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    max-width: 100%;
+
+    gap: 0.8em;
+    color: var(--text-light);
+}
+
+.landingPage-references-text h2 {
+    font-size: 1.6em;
+    font-weight: 650;
+    letter-spacing: 1px;
+    color: var(--primary);
+}
+
+.landingPage-references-text h3 {
+    color: var(--text-light);
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.landingPage-references-text p {
+    font-size: 1.1em;
+    font-weight: 550;
+}
+
+
+
+.landingPage-references-projects {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.references-track {
+    display: flex;
+    gap: 1.9rem;
+    transform: translateX(calc(var(--slide-index) * -434px));
+    transition: transform 0.5s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* ----- Kép és overlay-e ----- */
+.reference-card {
+    position: relative;
+
+    width: 404px;
+    height: 550px;
+
+    flex-shrink: 0;
+}
+
+.reference-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: top center;
+
+    display: block;
+
+    border-radius: var(--radius-l);
+
+    transition: transform 0.4s ease;
+}
+
+.reference-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    border: 1px solid var(--primary);
+
+    padding: 2rem;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.75);
+
+    opacity: 0;
+
+    border-radius: var(--radius-l);
+    color: var(--text-light);
+
+    transition: opacity 0.35s ease;
+}
+
+.reference-overlay a {
+    text-decoration: none;
+
+    background: var(--primary);
+    padding: 12px;
+    border-radius: var(--radius-l);
+
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+
+    transition:
+        transform 0.25s ease,
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.reference-overlay a:hover {
+    transform: translateY(-4px);
+
+    background: var(--accent);
+    color: var(--text-dark);
+}
+
+.reference-card:hover .reference-overlay {
+    opacity: 1;
+}
+
+.reference-overlay-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.reference-overlay-text h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.reference-overlay-text p {
+    font-size: 1rem;
+    font-weight: 550;
+}
+
+
+.landingPage-references-slider {
+    width: 1272px;
+    overflow: hidden;
+}
+
+.references-arrow {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--primary);
+    border-radius: var(--radius-pill);
+
+    background: var(--bg-secondary);
+    color: var(--primary);
+
+    font-size: 1.3rem;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.references-arrow i {
+    display: flex;
+    align-items: center;
+}
+
+.references-arrow:hover:not(:disabled) {
+    background: var(--bg);
+}
+
+.references-arrow:disabled {
+    opacity: 0;
+    cursor: default;
+}
+
+/* ---------------------------------------------------------Animációk------------------------------------------------- */
+.hiddenReferences {
+    transform: rotateY(180deg);
+
+    transition: all 1s ease;
+    transition-delay: 0.15s;
+}
+
+.showReferences {
+    transform: rotateY(0);
+}
+
+
+
+/* --------------------------------------------------------- Mobilos verzió ------------------------------------------------- */
+@media (max-width: 768px) {
+    .landingPage-references {
+        padding: var(--section-padding-mobile) 0;
+    }
+
+
+    /* .landingPage-references-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        max-width: 100%;
+
+        gap: 0.8em;
+        color: var(--text-light);
+    } */
+
+    .landingPage-references-text h2 {
+        font-size: 1.3em;
+        font-weight: 650;
+        letter-spacing: 1px;
+        color: var(--primary);
+    }
+
+    .landingPage-references-text h3 {
+        color: var(--text-light);
+        text-align: center;
+        font-size: 1.2em;
+        max-width: 90%;
+        font-weight: 600;
+    }
+
+    .landingPage-references-text p {
+        font-size: 0.9em;
+        max-width: 90%;
+        text-align: center;
+        font-weight: 550;
+    }
+
+
+    .landingPage-references-projects {
+        gap: 8px;
+    }
+
+    .landingPage-references-slider {
+        width: 280px;
+        max-width: calc(100% - 88px);
+        overflow: hidden;
+    }
+
+    .references-track {
+        gap: 0;
+        transform: translateX(calc(var(--slide-index) * -280px));
+    }
+
+    .reference-card {
+        width: min(280px, calc(100vw - 40px));
+        height: 400px;
+    }
+
+    .references-arrow {
+        width: 36px;
+        height: 36px;
+        flex-shrink: 0;
+    }
+}
+
+
+/* --------------------------------------------------------- Laptopos verzió ------------------------------------------------- */
+/* @media (min-width: 1024px) and (max-width: 1500px) {
+    
+} */

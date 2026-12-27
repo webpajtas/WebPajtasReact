@@ -1,0 +1,275 @@
+/* ---------------------------------------------------------LandingPage Hero Section------------------------------------------------- */
+.landingPage-hero {
+    position: relative;
+    width: 100%;
+    height: 100dvh;
+}
+
+/* Hero section szövegek */
+.landingPage-hero-content {
+    position: absolute;
+    top: 25%;
+    left: 7%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    max-width: 700px;
+}
+
+.landingPage-hero-content p {
+    width: fit-content;
+
+    border-radius: var(--radius-pill);
+
+    backdrop-filter: blur(10px);
+
+    letter-spacing: 1px;
+    color: var(--primary);
+    font-weight: 650;
+    font-size: 1.15rem;
+}
+
+.landingPage-hero-content h1 {
+    color: var(--text-light);
+    font-size: clamp(1.5rem, 3vw, 2.8rem);
+}
+
+.landingPage-hero-content h1 span {
+    color: var(--primary);
+}
+
+.landingPage-hero-content h2 {
+    font-size: clamp(1.1rem, 3vw, 1.15rem);
+    font-weight: 500;
+    color: var(--text-light);
+}
+
+/* Gombok */
+.landingPage-hero-cta {
+    display: flex;
+    gap: 1rem;
+}
+
+.landingPage-hero-cta-first {
+    padding: 1rem;
+    border-radius: var(--radius-l);
+    box-shadow: 0 7px 15px rgba(16, 161, 229, 0.25);
+    background: var(--blue-button-gradient);
+
+    border: 1px solid black;
+    color: var(--text-dark);
+
+    letter-spacing: 0.8px;
+    cursor: pointer;
+    min-width: 180px;
+    font-size: 1rem;
+    font-weight: 800;
+
+    transition:
+        transform 0.25s ease;
+}
+
+.landingPage-hero-cta-first:hover {
+    transform: translateY(-4px);
+}
+
+.landingPage-hero-cta-second {
+    padding: 1rem;
+    border-radius: var(--radius-l);
+
+    background: transparent;
+    border: 2px solid var(--text-light);
+    color: var(--text-light);
+
+    letter-spacing: 0.8px;
+    cursor: pointer;
+    min-width: 180px;
+    font-size: 1rem;
+    font-weight: 550;
+
+    transition:
+        transform 0.25s ease,
+        border 0.25s ease,
+        color 0.25s ease-in-out;
+}
+
+.landingPage-hero-cta-second:hover {
+    transform: translateY(-4px);
+    border: 2px solid var(--primary);
+    color: var(--primary) !important;
+}
+
+/* Funkciók */
+.landingPage-hero-functions {
+    width: 80%;
+    overflow: hidden;
+    display: flex;
+}
+
+.landingPage-hero-functions::-webkit-scrollbar {
+    display: none;
+}
+
+.landingPage-hero-functions-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    padding-right: 2em;
+
+    flex-shrink: 0;
+    width: max-content;
+
+    animation: spin 6s linear infinite;
+}
+
+.landingPage-hero-functions:hover .landingPage-hero-functions-group {
+    animation-play-state: paused;
+}
+
+.landingPage-hero-functions-groupCard {
+    display: flex;
+    gap: 0.5em;
+    justify-content: center;
+    align-items: center;
+}
+
+.landingPage-hero-functions-groupCard i {
+    font-size: 1.5rem;
+    color: var(--primary);
+}
+
+.landingPage-hero-functions-groupCard p {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-light);
+    text-align: center;
+    align-content: center;
+}
+
+
+/* Hero section kép */
+.landingPage-hero-image {
+    width: 100%;
+    height: 100%;
+}
+
+.landingPage-hero-image img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* ---------------------------------------------------------Animációk------------------------------------------------- */
+
+@keyframes loopedScroll {
+    from {
+        transform: translateX(-50%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes spin {
+    from {
+        translate: 0;
+    }
+
+    to {
+        translate: -100%;
+    }
+}
+
+/* --------------------------------------------------------- Mobilos verzió ------------------------------------------------- */
+@media (max-width: 768px) {
+    .landingPage-hero {
+        position: relative;
+        height: auto;
+        overflow: hidden;
+        min-height: 100dvh;
+    }
+
+    .landingPage-hero-content {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        z-index: 1;
+
+        padding: 120px 25px 50px;
+
+        max-width: 100%;
+        box-sizing: border-box;
+
+        gap: 1.6rem;
+    }
+
+    .landingPage-hero-content p {
+        font-size: 0.9rem;
+    }
+
+    .landingPage-hero-content h1 {
+        font-size: 2.2rem;
+        line-height: 1.1;
+    }
+
+    .landingPage-hero-content h2 {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .landingPage-hero-cta {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .landingPage-hero-cta button:first-child,
+    .landingPage-hero-cta button:last-child {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .landingPage-hero-functions {
+        width: 100%;
+    }
+
+    .landingPage-hero-functions:hover .landingPage-hero-functions-group {
+        animation-play-state: running;
+    }
+
+    .landingPage-hero-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+    }
+
+    .landingPage-hero-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+/* --------------------------------------------------------- Tabletes verzió ------------------------------------------------- */
+@media (min-width: 767px) and (max-width: 1023px) {
+    .landingPage-hero-content {
+        gap: 2.5rem;
+    }
+
+    .landingPage-hero-cta {
+        flex-direction: row;
+        gap: 1rem;
+    }
+}
+
+/* --------------------------------------------------------- Laptopos verzió ------------------------------------------------- */
+/* @media (min-width: 1024px) and (max-width: 1439px) {
+
+} */

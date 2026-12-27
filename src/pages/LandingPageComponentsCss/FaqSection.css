@@ -1,0 +1,193 @@
+/* ---------------------------------------------------------LandingPage Gyakran Ismételt Kérdések------------------------------------------------- */
+.landingPage-faq {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: var(--section-padding) 0;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-light);
+}
+
+.landingPage-faqHeader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.landingPage-faqHeader h2 {
+    display: flex;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 650;
+    letter-spacing: 1px;
+    color: var(--primary);
+}
+
+.landingPage-faqHeader p {
+    color: var(--text-light);
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 550;
+    max-width: 50%;
+}
+
+
+
+
+
+
+.landingPage-faqCardsContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+
+    max-width: 1400px;
+    width: 100%;
+    gap: 1.5rem;
+}
+
+.landingPage-faqCard {
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: var(--shadow-s);
+    border: 1px solid var(--bg-surface);
+    border-radius: var(--radius-l);
+}
+
+.landingPage-faqCard:hover {
+    border-color: var(--primary);
+}
+
+.landingPage-faqCard:hover .landingPage-faqCard-header {
+    color: var(--primary);
+}
+
+.landingPage-faqCard.faqCard-open {
+    border-color: var(--primary);
+}
+
+.landingPage-faqCard-header {
+    display: flex;
+    padding: 1.5rem 1.6rem;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-light);
+    cursor: pointer;
+
+    transition: color 0.3s ease;
+}
+
+.landingPage-faqCard-header h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.faqCard-statusIcon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.faqCard-statusIcon span {
+    width: 20px;
+    height: 2px;
+
+    border-radius: 5px;
+    background: var(--primary);
+    
+    transition: transform 0.65s ease;
+}
+
+.faqCard-statusIcon.faqCard-statusIcon-open span:nth-child(1) {
+    transform: translateX(20px) rotate(0);
+}
+
+.faqCard-statusIcon.faqCard-statusIcon-closed span:nth-child(1) {
+
+    transform: translateX(20px) rotate(90deg);
+}
+
+
+.landingPage-faqCard-answear {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.3s ease;
+}
+
+.landingPage-faqCard-answear p {
+    overflow: hidden;
+
+    margin: 0;
+    padding: 0 2rem;
+
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+
+    color: var(--text-muted);
+
+    opacity: 0;
+    transition:
+        opacity 0.3s ease,
+        padding 0.3s ease;
+}
+
+.landingPage-faqCard.faqCard-open .landingPage-faqCard-answear {
+    grid-template-rows: 1fr;
+}
+
+.landingPage-faqCard.faqCard-open .landingPage-faqCard-answear p {
+    padding: 0 2rem 1.5rem;
+    opacity: 1;
+}
+
+/* ---------------------------------------------------------Animációk------------------------------------------------- */
+.hiddenFaq {
+    opacity: 0;
+    transform: translateY(60px);
+
+    transition:
+        opacity 0.65s ease var(--faq-delay),
+        transform 0.65s ease var(--faq-delay),
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.showFaq {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --------------------------------------------------------- Mobilos verzió ------------------------------------------------- */
+@media (max-width: 768px) {
+    .landingPage-faqHeader h2 {
+        display: flex;
+        justify-content: center;
+        font-size: 1.3em;
+    }
+
+    .landingPage-faqHeader p {
+        font-size: 1em;
+        max-width: 90%;
+    }
+
+    .landingPage-faqCardsContainer {
+        grid-template-columns: 1fr;
+
+        max-width: 360px;
+    }
+
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .landingPage-faqCardsContainer {
+        grid-template-columns: 1fr;
+        max-width: 80%;
+    }
+
+}

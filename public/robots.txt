@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Admin Felület
+Disallow: /admin-panel/
+
+# PHP admin API
+Disallow: /webSaleApi/adminPage/
+
+
+Sitemap: https://webpajtas.hu/sitemap.xml

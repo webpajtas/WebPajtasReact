@@ -1,0 +1,949 @@
+/* ---------------------------------------------------------LandingPage Miért Minket Válassz------------------------------------------------- */
+.landingPage-whyUs {
+    display: flex;
+    flex-direction: column;
+    gap: 2.1rem;
+    /* padding: 35px 0; */
+    padding: var(--section-padding) 35px;
+
+    overflow-x: clip;
+}
+
+.landingPage-whyUsTitle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.landingPage-whyUsTitle h2 {
+    display: flex;
+    justify-content: center;
+    font-size: 1.4rem;
+    font-weight: 650;
+    letter-spacing: 1px;
+    color: var(--primary);
+}
+
+.landingPage-whyUsTitle p {
+    color: var(--text-light);
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 550;
+    max-width: 50%;
+}
+
+
+.landingPage-whyUsCardsContainer {
+    width: min(100%, 1200px);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.landingPage-whyUsCard {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 0.5em;
+    align-items: center;
+
+    min-height: 190px;
+    padding: 24px;
+
+    border: 1px solid var(--bg-surface);
+    border-radius: var(--radius-2xl);
+    background: var(--bg-secondary);
+
+    overflow: hidden;
+}
+
+.landingPage-whyUsCard:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-l);
+}
+
+
+
+.landingPage-whyUsCard-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    width: 100%;
+    height: 100%;
+    gap: 0.2em;
+
+    text-align: left;
+}
+
+.landingPage-whyUsCard-text h3 {
+    text-align: left;
+    font-size: 1.4rem;
+    color: var(--text-light);
+}
+
+.landingPage-whyUsCard-text p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+
+/* -------------------------------------------------- 1 Kártya -------------------------------------------------- */
+.whyUsCard-first {
+    --phone-w: 8.5em;
+    --phone-h: 13em;
+    --bezel: 4px;
+    --screen-w: calc(var(--phone-w) - 1 * var(--bezel));
+    --screen-h: calc(var(--phone-h) - 1 * var(--bezel));
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: var(--phone-h);
+}
+
+.firstCard-border {
+    position: relative;
+    box-sizing: border-box;
+    width: var(--phone-w);
+    height: var(--phone-h);
+
+    border: var(--bezel) solid var(--bg);
+
+    border-radius: 10px;
+    background: var(--bg-secondary);
+    overflow: hidden;
+
+    animation: phoneRotate 6s ease-in-out infinite;
+}
+
+.firstCard-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    box-sizing: border-box;
+    width: var(--screen-w);
+    height: var(--screen-h);
+    padding: 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.6em;
+    background: var(--bg-surface);
+
+    animation: screenCounterRotate 6s ease-in-out infinite;
+}
+
+.firstCard-header {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    flex: 0 0 auto;
+}
+
+.firstCard-headerPoints {
+    display: flex;
+    gap: 4px;
+}
+
+.firstCard-headerPoints span {
+    width: 0.4em;
+    height: 0.4em;
+    border-radius: 50%;
+}
+
+.firstCard-headerPoints span:nth-child(1) {
+    background: red;
+}
+
+.firstCard-headerPoints span:nth-child(2) {
+    background: yellow;
+}
+
+.firstCard-headerPoints span:nth-child(3) {
+    background: green;
+}
+
+.firstCard-headerRow {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.firstCard-headerRow span {
+    width: 90%;
+    height: 0.5em;
+    border-radius: 999px;
+    background: var(--bg-secondary);
+}
+
+.firstCard-content {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.firstCard-content span {
+    height: 0.4em;
+    border-radius: 999px;
+    background: var(--bg-secondary);
+}
+
+.firstCard-content span:nth-child(1) {
+    width: 70%;
+}
+
+.firstCard-content span:nth-child(2) {
+    width: 55%;
+}
+
+.firstCard-content span:nth-child(3) {
+    width: 85%;
+}
+
+.firstCard-content span:nth-child(4) {
+    width: 45%;
+}
+
+/* ----------- Megállitjuk hogyha nem látszi a képernyőn --------- */
+.hiddenWhyUs .firstCard-border,
+.hiddenWhyUs .firstCard-container {
+    animation-play-state: paused;
+}
+
+.showWhyUs .firstCard-border,
+.showWhyUs .firstCard-container {
+    animation-play-state: running;
+}
+
+/* -------------------------------------------------- 2 Kártya -------------------------------------------------- */
+.whyUsCard-second {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+
+    overflow: hidden;
+    box-sizing: border-box;
+    width: auto;
+    padding: 5%;
+    border-radius: 15px;
+    border: 1px solid var(--bg);
+    background: var(--bg-surface);
+}
+
+.secondCard-texts {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.secondCard-texts p {
+    font-size: 1.5em;
+    color: var(--text-light);
+    font-weight: 650;
+}
+
+.secondCard-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.secondCard-form div {
+    width: auto;
+    height: auto;
+
+    background: var(--bg-secondary);
+    border: 2px solid var(--bg);
+    border-radius: 15px;
+    color: var(--text-light);
+    padding: 0.2em 0.5em;
+
+    pointer-events: none;
+}
+
+.secondCard-form p {
+    font-size: 0.8em;
+    font-weight: 550;
+}
+
+.secondCard-form button {
+    background: var(--primary);
+    border-radius: 25px;
+    border: none;
+    padding: 0.3em 0.6em;
+    font-weight: 650;
+
+    animation: buttonHover 6s ease-in-out infinite;
+}
+
+.secondCard-cursor {
+    position: absolute;
+
+    top: -5%;
+    right: -5%;
+
+    animation: cursorMoving 6s ease-in-out infinite;
+}
+
+.secondCard-cursor img {
+    width: 20px;
+    height: 20px;
+}
+
+/* ----------- Megállitjuk hogyha nem látszi a képernyőn --------- */
+.hiddenWhyUs .secondCard-form button,
+.hiddenWhyUs .secondCard-cursor {
+    animation-play-state: paused;
+}
+
+.showWhyUs .secondCard-form button,
+.showWhyUs .secondCard-cursor {
+    animation-play-state: running;
+}
+
+
+/* -------------------------------------------------- 3 Kártya -------------------------------------------------- */
+.whyUsCard-third {
+    display: flex;
+    justify-content: center;
+    background-color: var(--bg);
+    border-radius: 15px;
+    padding: 5%;
+    height: 80%;
+}
+
+.thirdCard-point-container {
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    gap: 0.5em;
+}
+
+.thirdCard-point-container::after {
+    position: absolute;
+
+    content: "";
+    background: var(--primary);
+    top: 31.5%;
+    left: 10%;
+
+    border-radius: 999px;
+    width: 80%;
+    height: 1px;
+
+    animation: lineGoing 6s ease-in-out infinite;
+}
+
+.thirdCard-point {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5em;
+}
+
+
+
+.thirdCard-point span {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: var(--primary);
+}
+
+.thirdCard-point p {
+    font-size: 0.9em;
+    color: var(--text-light);
+    font-weight: 650;
+}
+
+/* ----------- Megállitjuk hogyha nem látszi a képernyőn --------- */
+.hiddenWhyUs .thirdCard-point-container::after {
+    animation-play-state: paused;
+}
+
+.showWhyUs .thirdCard-point-container::after {
+    animation-play-state: running;
+}
+
+/* -------------------------------------------------- 4 Kártya -------------------------------------------------- */
+.whyUsCard-fourth {
+    display: flex;
+
+
+    height: 11em;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    background-color: var(--bg);
+    border-radius: 15px;
+    padding: 5%;
+}
+
+.fourthCard-messageBox {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+
+    animation: messageBoxGoing 12s ease-in-out infinite;
+}
+
+.fourthCard-message-left,
+.fourthCard-message-right {
+    font-size: 0.9em;
+    font-weight: 650;
+    color: var(--text-light);
+    max-width: 75%;
+    padding: 0.6em 0.8em;
+    border-radius: 12px;
+}
+
+.fourthCard-message-left {
+    background: var(--bg-secondary);
+    margin-right: auto;
+}
+
+.fourthCard-message-right {
+    background: var(--bg-surface);
+    margin-left: auto;
+}
+
+/* ----------- Megállitjuk hogyha nem látszi a képernyőn --------- */
+.hiddenWhyUs .fourthCard-messageBox {
+    animation-play-state: paused;
+}
+
+.showWhyUs .fourthCard-messageBox {
+    animation-play-state: running;
+}
+
+
+/* ---------------------------------------------------------Animációk------------------------------------------------- */
+
+/* -------------------------- 1 Kártya Animációi ---------------------------- */
+@keyframes phoneRotate {
+
+    0%,
+    10% {
+        transform: rotate(0deg);
+    }
+
+    35%,
+    60% {
+        transform: rotate(90deg);
+    }
+
+    85%,
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes screenCounterRotate {
+
+    0%,
+    10% {
+        width: var(--screen-w);
+        height: var(--screen-h);
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    35%,
+    60% {
+        width: var(--screen-h);
+        height: var(--screen-w);
+        transform: translate(-50%, -50%) rotate(-90deg);
+    }
+
+    85%,
+    100% {
+        width: var(--screen-w);
+        height: var(--screen-h);
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+}
+
+
+/* -------------------------- 2 Kártya Animációi ---------------------------- */
+@keyframes cursorMoving {
+    0% {
+        transform: translateX(0);
+    }
+
+    40% {
+        transform: translate(-7em, 13em);
+    }
+
+    50% {
+        transform: translate(-7em, 13em) scale(1.2);
+    }
+
+    60% {
+        transform: translate(-7em, 13em) scale(1);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes buttonHover {
+    0% {
+        background: var(--primary);
+    }
+
+    40% {
+        background: var(--primary);
+    }
+
+    50% {
+        background: var(--bg);
+    }
+
+    60% {
+        background: var(--primary);
+    }
+
+    100% {
+        background: var(--primary);
+    }
+
+}
+
+/* -------------------------- 3 Kártya Animációi ---------------------------- */
+@keyframes lineGoing {
+    0% {
+        width: 0;
+    }
+
+    25% {
+        width: 28%;
+    }
+
+    50% {
+        width: 54%;
+    }
+
+    75% {
+        width: 80%;
+    }
+
+    100% {
+        width: 0;
+    }
+}
+
+/* -------------------------- 4 Kártya Animációi ---------------------------- */
+@keyframes messageBoxGoing {
+    0% {
+        transform: translateY(0);
+    }
+
+    15% {
+        transform: translateY(0);
+    }
+
+    25% {
+        transform: translateY(-80%);
+    }
+
+    35% {
+        transform: translateY(-80%);
+    }
+
+    50% {
+        transform: translateY(-150%);
+    }
+
+    60% {
+        transform: translateY(-150%);
+    }
+
+    75% {
+        transform: translateY(-225%);
+    }
+
+    95% {
+        transform: translateY(-225%);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+/* -------------------------------------- Scroll Animáció -------------------------------------- */
+.hiddenWhyUs {
+    opacity: 0;
+
+    transition: transform 1.3s ease, opacity 0.65s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hiddenWhyUs:nth-child(1) {
+    transform: translate(50%, 50%) scale(0.5);
+}
+
+.hiddenWhyUs:nth-child(2) {
+    transform: translate(-50%, 50%) scale(0.5);
+}
+
+.hiddenWhyUs:nth-child(3) {
+    transform: translate(50%, -50%) scale(0.5);
+}
+
+.hiddenWhyUs:nth-child(4) {
+    transform: translate(-50%, -50%) scale(0.5);
+}
+
+
+.showWhyUs {
+    opacity: 1;
+}
+
+.showWhyUs:nth-child(1),
+.showWhyUs:nth-child(2),
+.showWhyUs:nth-child(3),
+.showWhyUs:nth-child(4) {
+    transform: translate(0, 0) scale(1);
+}
+
+/* --------------------------------------------------------- Mobilos verzió ------------------------------------------------- */
+@media (max-width: 767px) {
+
+    .landingPage-whyUs {
+        padding: var(--section-padding-mobile) 20px;
+    }
+
+    .landingPage-whyUsTitle h2 {
+        display: flex;
+        justify-content: center;
+        font-size: 1.2em;
+    }
+
+    .landingPage-whyUsTitle p {
+        font-size: 1em;
+        max-width: 90%;
+    }
+
+
+    .landingPage-whyUsCardsContainer {
+        grid-template-columns: 1fr;
+        gap: 2em;
+        justify-items: center;
+    }
+
+    .landingPage-whyUsCard {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* -------------------------- 1 Kártya ---------------------------- */
+    .whyUsCard-first {
+        --phone-w: 5.5em;
+        --phone-h: 9.5em;
+        --bezel: 3px;
+    }
+
+    /* -------------------------- 2 Kártya ---------------------------- */
+    .secondCard-form p {
+        font-size: 0.7em;
+        font-weight: 550;
+    }
+
+    @keyframes cursorMoving {
+        0% {
+            transform: translateX(0);
+        }
+
+        40% {
+            transform: translate(-5em, 12.5em);
+        }
+
+        50% {
+            transform: translate(-5em, 12.5em) scale(1.2);
+        }
+
+        60% {
+            transform: translate(-5em, 12.5em) scale(1);
+        }
+
+        100% {
+            transform: translateX(0);
+        }
+    }
+
+    /* -------------------------- 3 Kártya ---------------------------- */
+    .thirdCard-point-container {
+        flex-direction: column;
+        gap: 0.5em;
+    }
+
+    .thirdCard-point-container::after {
+        position: absolute;
+
+        content: "";
+        background: var(--primary);
+        top: 20%;
+        left: 3.8%;
+
+        border-radius: 999px;
+        height: 70%;
+        width: 1px;
+
+        animation: lineGoing 6s ease-in-out infinite;
+    }
+
+    .thirdCard-point {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 0.8em;
+    }
+
+    .thirdCard-point span {
+        width: 9px;
+        height: 9px;
+    }
+
+    .thirdCard-point p {
+        font-size: 0.85em;
+    }
+
+    @keyframes lineGoing {
+        0% {
+            height: 0;
+        }
+
+        25% {
+            height: 21%;
+        }
+
+        50% {
+            height: 42%;
+        }
+
+        75% {
+            height: 59%;
+        }
+
+        100% {
+            height: 0;
+        }
+    }
+
+
+    /* -------------------------- 4 Kártya ---------------------------- */
+    .fourthCard-message-left,
+    .fourthCard-message-right {
+        font-size: 0.8em;
+        padding: 0.5em 0.7em;
+    }
+
+    @keyframes messageBoxGoing {
+        0% {
+            transform: translateY(0);
+        }
+
+        15% {
+            transform: translateY(0);
+        }
+
+        25% {
+            transform: translateY(-95%);
+        }
+
+        35% {
+            transform: translateY(-95%);
+        }
+
+        50% {
+            transform: translateY(-180%);
+        }
+
+        60% {
+            transform: translateY(-180%);
+        }
+
+        75% {
+            transform: translateY(-250%);
+        }
+
+        95% {
+            transform: translateY(-250%);
+        }
+
+        100% {
+            transform: translateY(0);
+        }
+    }
+
+}
+
+/* --------------------------------------------------------- Tabletes verzió ------------------------------------------------- */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .landingPage-whyUs {
+        padding: var(--section-padding-ipad);
+    }
+
+    .landingPage-whyUsCardsContainer {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* -------------------------- 1 Kártya ---------------------------- */
+    .whyUsCard-first {
+        --phone-w: 5.5em;
+        --phone-h: 9.5em;
+        --bezel: 3px;
+    }
+
+    /* -------------------------- 2 Kártya ---------------------------- */
+    .secondCard-form p {
+        font-size: 0.7em;
+        font-weight: 550;
+    }
+
+    @keyframes cursorMoving {
+        0% {
+            transform: translateX(0);
+        }
+
+        40% {
+            transform: translate(-5em, 12.5em);
+        }
+
+        50% {
+            transform: translate(-5em, 12.5em) scale(1.2);
+        }
+
+        60% {
+            transform: translate(-5em, 12.5em) scale(1);
+        }
+
+        100% {
+            transform: translateX(0);
+        }
+    }
+
+    /* -------------------------- 3 Kártya ---------------------------- */
+    .thirdCard-point-container {
+        flex-direction: column;
+        gap: 0.5em;
+    }
+
+    .thirdCard-point-container::after {
+        position: absolute;
+
+        content: "";
+        background: var(--primary);
+        top: 29%;
+        left: 3.5%;
+
+        border-radius: 999px;
+        height: 80%;
+        width: 1px;
+
+        animation: lineGoing 6s ease-in-out infinite;
+    }
+
+    .thirdCard-point {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 0.8em;
+    }
+
+    .thirdCard-point span {
+        width: 9px;
+        height: 9px;
+    }
+
+    .thirdCard-point p {
+        font-size: 0.85em;
+    }
+
+    @keyframes lineGoing {
+        0% {
+            height: 0;
+        }
+
+        25% {
+            height: 16%;
+        }
+
+        50% {
+            height: 29%;
+        }
+
+        75% {
+            height: 42%;
+        }
+
+        100% {
+            height: 0;
+        }
+    }
+
+
+    /* -------------------------- 4 Kártya ---------------------------- */
+    .fourthCard-message-left,
+    .fourthCard-message-right {
+        font-size: 0.8em;
+        padding: 0.5em 0.7em;
+    }
+
+    @keyframes messageBoxGoing {
+        0% {
+            transform: translateY(0);
+        }
+
+        15% {
+            transform: translateY(0);
+        }
+
+        25% {
+            transform: translateY(-95%);
+        }
+
+        35% {
+            transform: translateY(-95%);
+        }
+
+        50% {
+            transform: translateY(-180%);
+        }
+
+        60% {
+            transform: translateY(-180%);
+        }
+
+        75% {
+            transform: translateY(-250%);
+        }
+
+        95% {
+            transform: translateY(-250%);
+        }
+
+        100% {
+            transform: translateY(0);
+        }
+    }
+}
+
+/* --------------------------------------------------------- Laptopos verzió ------------------------------------------------- */
+/* @media (min-width: 1024px) and (max-width: 1500px) {
+} */

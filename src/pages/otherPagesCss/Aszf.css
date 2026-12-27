@@ -1,0 +1,244 @@
+/* ---------------- ÁSZF oldal ---------------- */
+
+.termsPage {
+    min-height: 100vh;
+    padding: 85px 20px 80px;
+    color: var(--text-light);
+
+    background:
+        radial-gradient(
+            circle 650px at 0% 0%,
+            rgba(0, 110, 190, 0.16),
+            transparent
+        ),
+        radial-gradient(
+            circle 550px at 100% 40%,
+            rgba(0, 180, 230, 0.08),
+            transparent
+        ),
+        var(--bg);
+}
+
+.termsPage-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* ---------------- Vissza link ---------------- */
+
+.termsPage-backLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 45px;
+
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.termsPage-backLink:hover {
+    color: var(--primary);
+}
+
+/* ---------------- Fejléc ---------------- */
+
+.termsPage-header {
+    padding-bottom: 35px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.termsPage-eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+
+    color: var(--primary);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.termsPage-header h1 {
+    margin: 0 0 18px;
+
+    color: var(--text-light);
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+.termsPage-header > p {
+    max-width: 750px;
+    margin: 0;
+
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.termsPage-updateDate {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 22px;
+
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* ---------------- Tartalomjegyzék ---------------- */
+
+.termsPage-toc {
+    margin: 35px 0;
+    padding: 28px 32px;
+
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-left: 2px solid var(--primary);
+    border-radius: var(--radius-l);
+}
+
+.termsPage-toc h2 {
+    margin: 0 0 18px;
+
+    color: var(--text-light);
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.termsPage-toc ol {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 35px;
+
+    margin: 0;
+    padding-left: 22px;
+}
+
+.termsPage-toc li {
+    padding-left: 4px;
+    color: var(--primary);
+    line-height: 1.6;
+}
+
+.termsPage-toc a {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.termsPage-toc a:hover {
+    color: var(--primary);
+}
+
+/* ---------------- ÁSZF fejezetei ---------------- */
+
+.termsPage-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.termsPage-section {
+    scroll-margin-top: 30px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.termsPage-section h2 {
+    margin: 0 0 18px;
+
+    color: var(--text-light);
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.termsPage-section p {
+    margin: 0 0 14px;
+
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+.termsPage-section p:last-child {
+    margin-bottom: 0;
+}
+
+/* ---------------- Oldal alja ---------------- */
+
+.termsPage-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    padding-top: 35px;
+}
+
+.termsPage-footer p {
+    margin: 0;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+.termsPage-contactLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.termsPage-contactLink:hover {
+    color: var(--accent);
+}
+
+.termsPage-privacyLink,
+.termsPage-homeLink {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.termsPage-privacyLink:hover,
+.termsPage-homeLink:hover {
+    color: var(--text-light);
+}
+
+/* ---------------- Mobil ---------------- */
+
+@media (max-width: 650px) {
+    .termsPage {
+        padding: 25px 18px 55px;
+    }
+
+    .termsPage-backLink {
+        margin-bottom: 32px;
+    }
+
+    .termsPage-toc {
+        padding: 22px 20px;
+    }
+
+    .termsPage-toc ol {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .termsPage-section h2 {
+        font-size: 1.2rem;
+    }
+
+    .termsPage-section p {
+        font-size: 0.95rem;
+        line-height: 1.8;
+    }
+}

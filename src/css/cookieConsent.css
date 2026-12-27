@@ -1,0 +1,196 @@
+.cookieConsent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.cookieConsentText p {
+    font-size: 0.98rem;
+    font-weight: 600;
+    letter-spacing: 0.1px;
+}
+
+.cookieConsent-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: fixed;
+    bottom: 25px;
+
+    border-radius: 22px;
+    padding: 1.5em 2.0em;
+    width: 60%;
+
+    z-index: 990;
+
+    background: var(--bg);
+    border: 1px solid var(--primary);
+
+    color: var(--text-light);
+
+}
+
+
+.cookieConsentButtons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 1em;
+}
+
+.cookieConsentButtons button {
+    padding: 1em 1.6em;
+    border-radius: 999px;
+
+    border: 1px solid transparent;
+
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.cookieConsentButtons button:nth-child(1) {
+    background: none;
+    border: none;
+    color: rgb(56, 192, 255);
+}
+
+.cookieConsentButtons button:nth-child(2) {
+    background: var(--bg-secondary);
+    color: var(--text-light);
+    border: 1px solid var(--bg-surface);
+    font-weight: 650;
+}
+
+.cookieConsentButtons button:nth-child(2):hover {
+    border: 1px solid var(--primary);
+}
+
+.cookieConsentButtons button:nth-child(3) {
+    background: var(--primary);
+    color: var(--text-dark);
+    font-weight: 650;
+}
+
+.cookieConsentButtons button:nth-child(3):hover {
+    transform: translateY(-1px);
+}
+
+
+/* ----------------------------------------------- Laptopos verzió ----------------------------------------------- */
+
+
+
+/* ----------------------------------------------- Tabletes verzió ----------------------------------------------- */
+@media (min-width: 481px) and (max-width: 768px) {
+
+    .cookieConsent-container {
+        flex-direction: column;
+        align-items: stretch;
+
+        width: calc(100% - 40px);
+        max-width: 650px;
+
+        bottom: 20px;
+
+        padding: 1.4rem 1.5rem;
+        gap: 1.2rem;
+
+        border-radius: 20px;
+    }
+
+    .cookieConsentText {
+        width: 100%;
+        text-align: center;
+    }
+
+    .cookieConsentText p {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .cookieConsentButtons {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.6rem;
+
+        width: 100%;
+    }
+
+    .cookieConsentButtons button {
+        width: 100%;
+        min-width: 0;
+
+        padding: 0.8rem 0.4rem;
+        font-size: 0.9rem;
+    }
+}
+
+
+/* ----------------------------------------------- Mobilos verzió ----------------------------------------------- */
+
+@media (max-width: 480px) {
+
+    .cookieConsent-container {
+        flex-direction: column;
+        align-items: stretch;
+
+        left: 50%;
+        bottom: 12px;
+
+        width: calc(100% - 24px);
+        max-width: 430px;
+
+        max-height: calc(100dvh - 24px);
+        overflow-y: auto;
+
+        padding: 1.2rem;
+        gap: 1rem;
+
+        border-radius: 18px;
+    }
+
+    .cookieConsentText {
+        width: 100%;
+        text-align: left;
+    }
+
+    .cookieConsentText p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        font-weight: 550;
+    }
+
+    .cookieConsentButtons {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.6rem;
+
+        width: 100%;
+    }
+
+    .cookieConsentButtons button {
+        width: 100%;
+        min-width: 0;
+        min-height: 44px;
+
+        padding: 0.75rem 0.4rem;
+
+        font-size: 0.85rem;
+    }
+
+    /* Beállítások külön sorban */
+    .cookieConsentButtons button:nth-child(1) {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+
+
+
+

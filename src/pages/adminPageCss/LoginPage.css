@@ -1,0 +1,119 @@
+.adminPanel-loginPage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100dvh;
+    width: 100%;
+    padding: 2rem;
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(circle at 50% 40%,
+            rgba(16, 161, 229, 0.09),
+            transparent 45%),
+        var(--bg);
+}
+
+.loginPage-form {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    width: 100%;
+    max-width: 460px;
+    padding: 3rem;
+
+    background: var(--bg-secondary);
+    border-radius: 20px;
+    border: 1px solid var(--primary);
+    box-sizing: border-box;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.2),
+        0 0 25px rgba(16, 161, 229, 0.05);
+}
+
+.loginPage-form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 50px;
+    padding: 12px 20px;
+    margin-top: 0.5rem;
+
+    background: var(--primary);
+    color: var(--text-light);
+    font-size: 1rem;
+    font-weight: 700;
+
+    border-radius: 10px;
+    border: 1px solid transparent;
+    outline: none;
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+
+.loginPage-form button:hover {
+    background: var(--primary-hover, #0D87BF);
+    box-shadow: 0 6px 20px rgba(16, 161, 229, 0.2);
+    transform: translateY(-2px);
+}
+
+.loginPage-form button:active {
+    transform: translateY(0);
+}
+
+.loginPage-form-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.loginPage-form-input {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.loginPage-form-input label {
+    color: var(--text-light);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.loginPage-form-input input {
+    width: 100%;
+    min-height: 48px;
+    padding: 0.75rem 1rem;
+
+    box-sizing: border-box;
+    background: var(--bg);
+    color: var(--text-light);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    outline: none;
+
+    font: inherit;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+}
+
+.loginPage-form-input input:hover {
+    border-color: rgba(16, 161, 229, 0.45);
+}
+
+.loginPage-form-input input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(16, 161, 229, 0.12);
+}

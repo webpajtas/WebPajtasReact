@@ -1,0 +1,86 @@
+/* Globális szinek */
+:root {
+  /* FŐ BRAND SZINEK */
+  --primary: #10A1E5;
+  --primary-hover: #0D87BF;
+  --accent: #10CEF9;
+
+  /* --primary: #38BDF8;
+  --primary-hover: #0EA5E9;
+  --accent: #67E8F9; */
+
+
+  /* HÁTTÉR SZINEK */
+
+  --bg: #0B1220;
+  --bg-secondary: #111C2D;
+  --bg-surface: #253448;
+  --bg-light: #EBEBEB;
+
+
+  /* RÉGEBBI SZINEK FEKETES */
+  /* --bg: #1C1F21;
+  --bg-secondary: #26292C;
+  --bg-surface: #42474D; */
+
+  /* BETŰ SZINEK */
+  --text-dark: oklch(20% 0.00011 271.152);
+  --text-light: oklch(95% 0.00011 271.152);
+  --text-muted-light: oklch(86% 0.01994 252.99);
+  --text-muted: oklch(73% 0.03675 256.407);
+
+
+  /* SHADOW SZINEK */
+  --shadow-s: 0 2px 8px rgba(255, 255, 255, 0.05);
+  --shadow-m: 0 6px 16px rgba(255, 255, 255, 0.07);
+  --shadow-l: 0 12px 25px rgba(255, 255, 255, 0.09);
+
+
+  /* TÉRKÖZÖK */
+  --space-xs: 4px;
+  --space-s: 8px;
+  --space-m: 12px;
+  --space-l: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+  --space-4xl: 64px;
+  --space-5xl: 96px;
+
+  /* BORDER RADIUSOK */
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 14px;
+  --radius-xl: 18px;
+  --radius-2xl: 24px;
+  --radius-pill: 999px;
+
+  /* Szekciók */
+
+  --section-padding: 96px;
+  --section-padding-ipad: 72px 35px;
+  --section-padding-mobile: 48px;
+
+  /* GRADIENTEK */
+  --blue-button-gradient:
+    linear-gradient(110deg,
+      #0D87BF 0%,
+      #10A1E5 45%,
+      #10CEF9 100%);
+
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Nunito Sans";
+}

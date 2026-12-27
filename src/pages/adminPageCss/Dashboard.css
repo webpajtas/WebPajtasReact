@@ -1,0 +1,62 @@
+.adminPage {
+    display: grid;
+    grid-template-columns: 0.6fr 2.4fr;
+
+    box-sizing: border-box;
+    padding: 100px 25px;
+    background: var(--bg);
+    min-height: 100dvh;
+    width: 100%;
+    color: var(--text-light);
+}
+
+.adminPage-dashboard-content {
+    max-width: 100%;
+}
+
+/* --------------------------------------------------------- Telefon/tablet/laptop ------------------------------------------------- */
+
+/* --------------------------------------------------------- Telefon/tablet/laptop ------------------------------------------------- */
+
+@media (max-width: 767px) {
+    /* egy oszlop: a sidebar felül, alatta a tartalom */
+    .adminPage {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .adminPage-content {
+        min-width: 0;
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .adminPage {
+        grid-template-columns: 200px minmax(0, 1fr);
+        gap: 1rem;
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .adminPage-content {
+        min-width: 0;
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 1024px) and (max-width: 1500px) {
+    .adminPage {
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 1.25rem;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .adminPage-content {
+        min-width: 0;
+        max-width: 100%;
+    }
+}
