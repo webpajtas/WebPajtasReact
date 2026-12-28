@@ -15,9 +15,9 @@ export default function PrivacyPolicy() {
                 "Név: Poráczki Zsolt",
                 "Jogállás: Egyéni vállalkozó",
                 "Márkanév, weboldal: WebPajtás – webpajtas.hu",
-                "Székhely: [SZÉKHELY]",
-                "Egyéni vállalkozói nyilvántartási szám: [NYILVÁNTARTÁSI SZÁM]",
-                "Adószám: [ADÓSZÁM]",
+                "Székhely: [SZÉKHELY HAMAROSAN]",
+                "Egyéni vállalkozói nyilvántartási szám: [NYILVÁNTARTÁSI SZÁM HAMAROSAN]",
+                "Adószám: [ADÓSZÁM HAMAROSAN]",
                 "E-mail: info@webpajtas.hu",
                 "Telefon: +36 30 954 6701",
                 "Az Adatkezelő adatvédelmi tisztviselőt nem jelölt ki, mert erre a GDPR 37. cikke alapján jelenlegi tevékenysége mellett nem köteles. Adatvédelmi kérdéseivel a fenti elérhetőségeken fordulhat hozzá."
@@ -113,8 +113,9 @@ export default function PrivacyPolicy() {
                 "KBOSS.hu Kft. (Számlázz.hu) – csak számlázás esetén | számlakiállítás | 1031 Budapest, Záhony utca 7.; cégjegyzékszám: 01-09-303201; adószám: 13421739-2-41; info@szamlazz.hu",
                 // "[KÜLSŐ KÖNYVELŐ – ha lesz, adatfeldolgozóként felveendő] | könyvelés | [NÉV, SZÉKHELY, ELÉRHETŐSÉG – kitöltendő]",
                 "A Rackhost adatfeldolgozói nyilatkozata szerint az adatokat elsődlegesen az Európai Gazdasági Térségen (EGT) belül kezelik.",
+                "Google Ireland Limited / Google LLC – csak statisztikai hozzájárulás esetén | látogatottsági statisztika (Google Analytics 4) | Gordon House, Barrow Street, Dublin 4, Írország / 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA",
                 "Egyéb címzettek: a NAV (számlaadatok, adóellenőrzés), valamint jogszabály alapján megkereső bíróság vagy hatóság.",
-                "Harmadik országba továbbítás: az ajánlatkérés adatait az Adatkezelő nem továbbítja az EGT-n kívülre."
+                "Harmadik országba továbbítás: az ajánlatkérő űrlap adatait az Adatkezelő nem továbbítja az EGT-n kívülre. Amennyiben Ön hozzájárul a statisztikai sütikhez, a Google Analytics 4 használata során az Amerikai Egyesült Államokba is történhet adattovábbítás (részletek a 11. pontban)."
             ]
         },
         {
@@ -152,7 +153,7 @@ export default function PrivacyPolicy() {
                 "Korlátozás (18. cikk) | meghatározott esetekben azt, hogy az adatot csak tároljuk",
                 "Adathordozhatóság (20. cikk) | a 6. cikk (1) b) pontja alapján, automatizáltan kezelt, Ön által megadott adatait géppel olvasható formában, illetve azok továbbítását",
                 "Tiltakozás (21. cikk) | a jogos érdeken alapuló adatkezelés megszüntetését a saját helyzetével kapcsolatos okból; ekkor az adatot csak kényszerítő erejű jogos ok vagy jogi igény miatt kezelhetjük tovább",
-                "A kérelem benyújtása: e-mailben info@webpajtas.hu vagy postai úton ([SZÉKHELY]).",
+                "A kérelem benyújtása: e-mailben info@webpajtas.hu vagy postai úton ([SZÉKHELY HAMAROSAN]).",
                 "- Az Adatkezelő legkésőbb a beérkezéstől számított egy hónapon belül válaszol. A határidő szükség esetén további két hónappal meghosszabbítható; erről egy hónapon belül tájékoztatást ad (12. cikk (3)).",
                 "- Az ügyintézés díjmentes. Egyértelműen megalapozatlan vagy túlzó kérelemnél díj számítható fel, vagy a kérelem megtagadható (12. cikk (5)).",
                 "- Ha a kérelmező személyazonossága kétséges, az Adatkezelő további információt kérhet (12. cikk (6)).",
@@ -178,12 +179,34 @@ export default function PrivacyPolicy() {
         },
         {
             id: "11",
-            title: "11. A tájékoztató módosítása",
+            title: "11. Süti (cookie) tájékoztató",
+            paragraphs: [
+                "A webpajtas.hu weboldal a működéséhez, valamint – az Ön előzetes hozzájárulása esetén – a látogatottság statisztikai méréséhez sütiket (cookie-kat) és helyi böngészőtárolást (localStorage) használ.",
+                "Mik ezek? A süti egy kisméretű szöveges fájl, amelyet a weboldal helyez el az Ön böngészőjében. A localStorage hasonló, de kizárólag az Ön böngészőjében tárolt adat, amely nem továbbítódik automatikusan minden szerverkérésnél.",
+                "11.1. Feltétlenül szükséges technikai elemek (hozzájárulás nélkül)",
+                "Név | Típus | Cél | Élettartam",
+                "Süti-beállítások mentése | böngésző localStorage | a látogató sütikezelési döntésének (elfogadás / elutasítás) megjegyzése, hogy ne jelenjen meg újra minden oldalbetöltésnél | a böngésző gyorsítótárának / helyi tárhelyének törléséig",
+                "PHPSESSID | munkamenet-süti (cookie) | kizárólag az adminisztrációs felület megnyitásakor és bejelentkezéskor jön létre a biztonságos működéshez és azonosításhoz; a nyilvános látogatói oldalakon nem használjuk | a munkamenet végéig (a böngésző bezárásáig)",
+                "Jogalap: az elektronikus hírközlési és információs társadalommal összefüggő szolgáltatásokra vonatkozó szabályok (Ekertv. 13/A. § (3) bekezdés), illetve az Adatkezelő jogos érdeke a weboldal biztonságos működtetéséhez (GDPR 6. cikk (1) f) pont).",
+                "11.2. Statisztikai / analitikai sütik (csak előzetes hozzájárulás után)",
+                "Név | Szolgáltató | Cél | Élettartam",
+                "_ga | Google Analytics 4 (Google Ireland Limited / Google LLC) | a látogatók megkülönböztetése statisztikai mérés céljából | legfeljebb 2 év (a Google beállításai szerint)",
+                "_ga_5YB019Q0KJ (vagy _ga_<azonosító>) | Google Analytics 4 (Google Ireland Limited / Google LLC) | a munkamenet-állapot megőrzése a látogatottsági adatok összesítéséhez | legfeljebb 2 év (a Google beállításai szerint)",
+                "Jogalap: az Ön önkéntes, előzetes hozzájárulása (GDPR 6. cikk (1) a) pont). Ezek a sütik és a mérési kódok kizárólag akkor töltődnek be, ha Ön a süti-panelben ezt kifejezetten elfogadja.",
+                "Adattovábbítás: a Google Analytics használata során technikai és használati adatok (pl. IP-cím, böngészőadatok, megtekintett oldalak) az Amerikai Egyesült Államokba is továbbításra kerülhetnek. A továbbítás alapja az EU–USA adatvédelmi keretre vonatkozó (EU) 2023/1795 megfelelőségi határozat (GDPR 45. cikk).",
+                "Egyéb külső követőkódok: a weboldal nem használ marketing- vagy reklámsütiket, közösségi média pixeleket, illetve külső beágyazott tartalmakat (pl. YouTube, Google Maps). A betűtípusok és ikonok saját tárhelyről töltődnek be.",
+                "11.3. Hozzájárulás visszavonása és sütik törlése",
+                "- A weboldal láblécében található „Süti beállítások” gombra kattintva bármikor újra megnyithatja a beállítópanelt, és módosíthatja vagy visszavonhatja a döntését.",
+                "- Elutasítás vagy visszavonás esetén a további mérés és adatgyűjtés azonnal leáll, és nem történik adatátvitel a Google szerverei felé.",
+                "- A már korábban elmentett sütiket és a helyi tárhely adatait a saját böngészője beállításaiban (Adatvédelem és biztonság / Böngészési adatok törlése) bármikor törölheti. A feltétlenül szükséges elemek letiltása az adminisztrációs felület működését korlátozhatja."
+            ]
+        },
+        {
+            id: "12",
+            title: "12. A tájékoztató módosítása",
             paragraphs: [
                 "Az Adatkezelő a tájékoztatót a működés vagy a jogszabályok változásakor módosítja. A hatályos változat a webpajtas.hu oldalon érhető el.",
-                "Hatályos: 2026.12.27",
-                "[SÜTI / COOKIE TÁJÉKOZTATÓ FEJEZET]",
-                "Ez a fejezet a weboldalon használt sütik felmérése és a Google Analytics bekötése után kerül véglegesítésre. Addig szándékosan nem tartalmaz süti-táblázatot."
+                "Hatályos: 2026.12.28"
             ]
         }
     ];
@@ -212,7 +235,7 @@ export default function PrivacyPolicy() {
 
                     <div className="privacyPage-updateDate">
                         <i className="bi bi-calendar3" aria-hidden="true"></i>
-                        <span>Utoljára frissítve: 2026.12.25</span>
+                        <span>Utoljára frissítve: 2026.12.28</span>
                     </div>
                 </header>
 
