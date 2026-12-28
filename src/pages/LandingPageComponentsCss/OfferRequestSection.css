@@ -141,7 +141,7 @@
     font-size: 2.6rem;
     font-weight: 700;
 
-    > b {
+    >b {
         color: var(--primary);
         font-weight: 750;
     }
@@ -400,6 +400,7 @@
     text-align: center;
     max-width: 85%;
 }
+
 .offerRequest-privacyPolicy a {
     text-decoration: none;
     color: var(--primary);
@@ -630,6 +631,33 @@
 
     .landingPage-offerRequest-formItem input {
         width: 100%;
+    }
+
+    .landingPage-offerRequest-formItem-selectCheckbox {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        align-items: stretch;
+        gap: 0.75rem;
+        width: 100%;
+    }
+
+    /* Csoport címe */
+    .landingPage-offerRequest-formItem-selectCheckbox label {
+        width: 100%;
+        margin-bottom: 0.25rem;
+    }
+
+    /* Választható elemek */
+    .landingPage-offerRequest-formItem-selectCheckbox input[type="checkbox"] {
+        display: inline-flex;
+
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+
+        justify-content: flex-start;
+        margin: 0;
     }
 }
 

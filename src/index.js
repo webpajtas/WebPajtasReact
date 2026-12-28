@@ -4,13 +4,13 @@ import './index.css';
 import App from './App';
 import "./App.css"
 import "bootstrap-icons/font/bootstrap-icons.css";
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 
 root.render(
 
-  <Helmet>
+  <HelmetProvider>
       <App />
-  </Helmet>
+  </HelmetProvider>
 );

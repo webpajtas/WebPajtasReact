@@ -70,10 +70,10 @@ export default function WhoToBuySection() {
             </div>
 
             <div className='whoToBuy-rightSide whoToBuyAnimationRightSide hiddenWhoToBuyLaptop'>
-                <img className='whoToBuy-rightSide-img' src={laptopPic} alt="Laptop kép" loading='lazy' />
+                <img className='whoToBuy-rightSide-img' src={laptopPic} alt="Laptop kép" loading='eager' />
 
                 <div className='whoToBuy-rightSide-website'>
-                    <img className='whoToBuy-rightSide-website-img' src={websitePic} alt="Weboldal teljes kép" loading='lazy' />
+                    <img className='whoToBuy-rightSide-website-img' src={websitePic} alt="Weboldal teljes kép" loading='eager' />
                 </div>
 
             </div>

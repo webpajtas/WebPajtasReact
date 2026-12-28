@@ -139,9 +139,16 @@
     width: 100%;
     height: auto;
 
-    animation: websiteScroll 12s ease-in-out infinite alternate;
+    animation: none;
+
+    /* animation: websiteScroll 12s ease-in-out infinite alternate; */
 }
 
+/* Görgetés csak a laptop megjelenése után */
+.whoToBuy-rightSide.showWhoToBuyLaptop .whoToBuy-rightSide-website-img {
+    animation: websiteScroll 12s ease-in-out infinite alternate;
+    animation-delay: 0.85s;
+}
 
 /* ---------------------------------------------------------Animációk------------------------------------------------- */
 .hiddenWhoToBuy {

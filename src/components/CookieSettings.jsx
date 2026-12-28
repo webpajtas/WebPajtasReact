@@ -58,7 +58,8 @@ export default function CookieSettings({
                         </div>
                         <p>Analitika</p>
                     </div>
-                    <div className='cookieSettings-setting'>
+                    {/* ---------------------------- ÁTÁLLITANI HA LESZ MARKETING SÜTI -------------------------- */}
+                    {/* <div className='cookieSettings-setting'>
                         <div className={`cookieToggle`}>
                             <input
                                 type="checkbox"
@@ -69,7 +70,7 @@ export default function CookieSettings({
                         </div>
 
                         <p>Marketing</p>
-                    </div>
+                    </div> */}
                 </div>
 
                 <div className='cookieSettings-buttons'>
